@@ -21,7 +21,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | --- | --- | --- | --- | --- |
 | [**RivalsiOS**](https://github.com/ibuhs/RivalsiOS) | Need for Speed Rivals | About 30 FPS, the game's cap | Direct Metal | Open world playable |
 | [**MVC3**](https://github.com/ibuhs/MVC3) | Marvel vs. Capcom 3: Fate of Two Worlds | 60 FPS in matches | Vulkan on Metal | Matches playable |
-| [**CryiOS**](https://github.com/ibuhs/CryiOS) | Crysis 3 | About 28 FPS warm, 14–26 FPS hot under Vulkan; not yet measured with Metal | Direct Metal, with Vulkan as fallback | Campaign playable |
+| [**CryiOS**](https://github.com/ibuhs/CryiOS) | Crysis 3 | Stable 30 FPS, the game's cap | Direct Metal | Campaign playable |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -33,7 +33,7 @@ Marvel vs. Capcom 3 at a full 60 FPS in matches. The game needed no title-specif
 
 ### [CryiOS](https://github.com/ibuhs/CryiOS)
 
-Crysis 3, with the campaign loading and playable. It now bundles the same direct Metal driver as RivalsiOS, checked on macOS and awaiting measurements on the phone. The notes cover the HDR lighting fix, the work that halved CPU use, and where the remaining GPU time goes.
+Crysis 3, with the campaign loading and playable. With the same direct Metal driver as RivalsiOS it holds 30 FPS even on a hot phone, where the Vulkan path fell to 14–26 FPS. The notes cover the HDR lighting fix, the work that halved CPU use, and where the remaining GPU time goes.
 
 ## How the ports work
 
