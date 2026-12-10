@@ -60,6 +60,15 @@ Call of Duty: Modern Warfare 3's campaign, from a new game into the first missio
 
 All-Pro Football 2K8, mostly playable on the phone, with hiccups. In the attract-mode demo game it ran at 40–55 FPS with the GPU about half busy; the title screen holds 60 FPS. The code generator read 23 of the game's jump tables short, so the port declares their full contents. The game's large heap needed the runtime's title memory cap removed. Score bar text and player shadows flickered until the Metal driver was set to copy guest memory at submission instead of letting the GPU read it directly.
 
+## Ports by other developers
+
+Xbox 360 recompilations with iOS builds by [n-elnouby](https://github.com/n-elnouby). They are separate projects, not made or tested by me; see each repository for its own state and instructions. The iOS work is on each repository's `ios-port` branch.
+
+| Project | Game | iOS guide |
+| --- | --- | --- |
+| [**LostOdysseyRecomp**](https://github.com/n-elnouby/LostOdysseyRecomp/tree/ios-port) | Lost Odyssey | [docs/IOS.md](https://github.com/n-elnouby/LostOdysseyRecomp/blob/ios-port/docs/IOS.md): iOS and macOS, including iCloud saves |
+| [**re-bluedragon**](https://github.com/n-elnouby/re-bluedragon/tree/ios-port) | Blue Dragon | [docs/IOS.md](https://github.com/n-elnouby/re-bluedragon/blob/ios-port/docs/IOS.md): iOS and macOS, including iCloud saves |
+
 ## How the ports work
 
 ```mermaid
