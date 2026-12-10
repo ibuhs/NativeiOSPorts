@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-6-brightgreen)
+![Games](https://img.shields.io/badge/games-7-brightgreen)
 
 </div>
 
@@ -25,6 +25,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**cry2iOS**](https://github.com/ibuhs/cry2iOS) | Crysis 2 | 31 FPS, the game's cap | Direct Metal | Boots into the campaign |
 | [**Fifa19iOS**](https://github.com/ibuhs/Fifa19iOS) | FIFA 19 Legacy Edition | 60 FPS outside loading | Direct Metal | Boots to the menus and pitch |
 | [**Horizon2iOS**](https://github.com/ibuhs/Horizon2iOS) | Forza Horizon 2 | 30 FPS, the game's cap | Direct Metal | Open world playable |
+| [**CODMW3iOS**](https://github.com/ibuhs/CODMW3iOS) | Call of Duty: Modern Warfare 3 | 60 FPS, the game's cap, in menus and most mission windows | Direct Metal | Campaign playable; multiplayer not available |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -49,6 +50,10 @@ FIFA 19 Legacy Edition at 60 FPS on a hot phone, apart from loading. The game is
 ### [Horizon2iOS](https://github.com/ibuhs/Horizon2iOS)
 
 Forza Horizon 2, driving the open world at its 30 FPS cap once the first shaders are built. It is three executables translated separately, with recompiler overrides and a racing touch overlay carried over from [FH2 Recompiled](https://github.com/Gabrick75/fh2-recompiled): a steering stick under the left thumb, gas and brake pedals under the right.
+
+### [CODMW3iOS](https://github.com/ibuhs/CODMW3iOS)
+
+Call of Duty: Modern Warfare 3's campaign, from a new game into the first missions. Menus and most mission windows hold the game's 60 FPS cap; some mission stretches fell to 37–58 FPS on a hot phone. The script interpreter needed its error jumps mapped, and the iOS audio driver was changed to stop menu crackle. Multiplayer is a separate executable the runtime cannot switch to yet.
 
 ## How the ports work
 
