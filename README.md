@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-3-brightgreen)
+![Games](https://img.shields.io/badge/games-5-brightgreen)
 
 </div>
 
@@ -22,6 +22,8 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**RivalsiOS**](https://github.com/ibuhs/RivalsiOS) | Need for Speed Rivals | About 30 FPS, the game's cap | Direct Metal | Open world playable |
 | [**MVC3**](https://github.com/ibuhs/MVC3) | Marvel vs. Capcom 3: Fate of Two Worlds | 60 FPS in matches | Vulkan on Metal | Matches playable |
 | [**CryiOS**](https://github.com/ibuhs/CryiOS) | Crysis 3 | Stable 30 FPS, the game's cap | Direct Metal | Campaign playable |
+| [**cry2iOS**](https://github.com/ibuhs/cry2iOS) | Crysis 2 | 31 FPS, the game's cap | Direct Metal | Boots into the campaign |
+| [**Fifa19iOS**](https://github.com/ibuhs/Fifa19iOS) | FIFA 19 Legacy Edition | 60 FPS outside loading | Direct Metal | Boots to the menus and pitch |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -34,6 +36,14 @@ Marvel vs. Capcom 3 at a full 60 FPS in matches. The game needed no title-specif
 ### [CryiOS](https://github.com/ibuhs/CryiOS)
 
 Crysis 3, with the campaign loading and playable. With the same direct Metal driver as RivalsiOS it holds 30 FPS even on a hot phone, where the Vulkan path fell to 14–26 FPS. The notes cover the HDR lighting fix, the work that halved CPU use, and where the remaining GPU time goes.
+
+### [cry2iOS](https://github.com/ibuhs/cry2iOS)
+
+Crysis 2, booting through the menus into the campaign's opening on the same direct Metal driver. On the phone it held 31 FPS after the level load with the GPU 32–65% busy. The only title-specific change is mapping the engine's Lua error jumps, located by matching them against the Crysis 3 port.
+
+### [Fifa19iOS](https://github.com/ibuhs/Fifa19iOS)
+
+FIFA 19 Legacy Edition at 60 FPS on a hot phone, apart from loading. The game is built from four executables: the main one and three DLLs it loads from the disc after start, each translated separately and loaded as a native library.
 
 ## How the ports work
 
