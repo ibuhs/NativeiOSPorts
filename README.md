@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-7-brightgreen)
+![Games](https://img.shields.io/badge/games-8-brightgreen)
 
 </div>
 
@@ -26,6 +26,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**Fifa19iOS**](https://github.com/ibuhs/Fifa19iOS) | FIFA 19 Legacy Edition | 60 FPS outside loading | Direct Metal | Boots to the menus and pitch |
 | [**Horizon2iOS**](https://github.com/ibuhs/Horizon2iOS) | Forza Horizon 2 | 30 FPS, the game's cap | Direct Metal | Open world playable |
 | [**CODMW3iOS**](https://github.com/ibuhs/CODMW3iOS) | Call of Duty: Modern Warfare 3 | 60 FPS, the game's cap, in menus and most mission windows | Direct Metal | Campaign playable; multiplayer not available |
+| [**APF2K8iOS**](https://github.com/ibuhs/APF2K8iOS) | All-Pro Football 2K8 | 60 FPS on the title screen; 40–55 FPS in the attract-mode demo game | Direct Metal | Games mostly playable, with hiccups |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -54,6 +55,10 @@ Forza Horizon 2, driving the open world at its 30 FPS cap once the first shaders
 ### [CODMW3iOS](https://github.com/ibuhs/CODMW3iOS)
 
 Call of Duty: Modern Warfare 3's campaign, from a new game into the first missions. Menus and most mission windows hold the game's 60 FPS cap; some mission stretches fell to 37–58 FPS on a hot phone. The script interpreter needed its error jumps mapped, and the iOS audio driver was changed to stop menu crackle. Multiplayer is a separate executable the runtime cannot switch to yet.
+
+### [APF2K8iOS](https://github.com/ibuhs/APF2K8iOS)
+
+All-Pro Football 2K8, mostly playable on the phone, with hiccups. In the attract-mode demo game it ran at 40–55 FPS with the GPU about half busy; the title screen holds 60 FPS. The code generator read 23 of the game's jump tables short, so the port declares their full contents. The game's large heap needed the runtime's title memory cap removed. Score bar text and player shadows flickered until the Metal driver was set to copy guest memory at submission instead of letting the GPU read it directly.
 
 ## How the ports work
 
