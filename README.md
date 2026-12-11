@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-8-brightgreen)
+![Games](https://img.shields.io/badge/games-9-brightgreen)
 
 </div>
 
@@ -27,6 +27,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**Horizon2iOS**](https://github.com/ibuhs/Horizon2iOS) | Forza Horizon 2 | 30 FPS, the game's cap | Direct Metal | Open world playable |
 | [**CODMW3iOS**](https://github.com/ibuhs/CODMW3iOS) | Call of Duty: Modern Warfare 3 | 60 FPS, the game's cap, in menus and most mission windows | Direct Metal | Campaign playable; multiplayer not available |
 | [**APF2K8iOS**](https://github.com/ibuhs/APF2K8iOS) | All-Pro Football 2K8 | 60 FPS on the title screen; 40–55 FPS in the attract-mode demo game | Direct Metal | Games mostly playable, with hiccups |
+| [**POPTFSiOS**](https://github.com/ibuhs/POPTFSiOS) | Prince of Persia: The Forgotten Sands | 30 FPS, the game's cap, outside shader compiles | Direct Metal | Boots into the opening level |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -59,6 +60,10 @@ Call of Duty: Modern Warfare 3's campaign, from a new game into the first missio
 ### [APF2K8iOS](https://github.com/ibuhs/APF2K8iOS)
 
 All-Pro Football 2K8, mostly playable on the phone, with hiccups. In the attract-mode demo game it ran at 40–55 FPS with the GPU about half busy; the title screen holds 60 FPS. The code generator read 23 of the game's jump tables short, so the port declares their full contents. The game's large heap needed the runtime's title memory cap removed. Score bar text and player shadows flickered until the Metal driver was set to copy guest memory at submission instead of letting the GPU read it directly.
+
+### [POPTFSiOS](https://github.com/ibuhs/POPTFSiOS)
+
+Prince of Persia: The Forgotten Sands, from the menus into the opening level at the game's 30 FPS cap on a hot phone, apart from new shaders compiling. One function's tail, placed after the next function, had to be declared to the code generator. Scenery flickered on the phone because the renderer answered the game's occlusion queries with guesses; the app now has it wait for the GPU's real counts.
 
 ## Ports by other developers
 
