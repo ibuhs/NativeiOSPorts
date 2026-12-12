@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-41-brightgreen)
+![Games](https://img.shields.io/badge/games-42-brightgreen)
 
 </div>
 
@@ -60,6 +60,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**WolfensteiniOS**](https://github.com/ibuhs/WolfensteiniOS) | Wolfenstein (2009) | 30 FPS, the game's cap, in 91 of 92 windows of the opening mission; 29.8 FPS in the other | Direct Metal | Opening mission playable from start to finish; every campaign map loads on a Mac; multiplayer not available; shaders built before the game starts |
 | [**NCA14iOS**](https://github.com/ibuhs/NCA14iOS) | NCAA Football 14 | 60 FPS during plays, 30 FPS in replays and close-ups, the game's own rates | Direct Metal | Matches playable; Road to Glory and offline Dynasty opened on a Mac; online features not available; shaders built before the game starts |
 | [**SleepingDogsiOS**](https://github.com/ibuhs/SleepingDogsiOS) | Sleeping Dogs | 30 FPS, the game's cap, in 95 of 96 windows of a 16-minute session | Direct Metal | Start of the story playable, on to the night market on a Mac; online features not available; shaders built before the game starts |
+| [**MarvelUltimateiOS**](https://github.com/ibuhs/MarvelUltimateiOS) | Marvel: Ultimate Alliance (Gold Edition) | 30 FPS in the first minute of the story; up to 60 FPS in menus and movies | Direct Metal | Start of the story playable; every zone and comic mission loads on a Mac; online features not available; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -224,6 +225,10 @@ NCAA Football 14, from the menus into a match. The game runs plays at 60 picture
 ### [SleepingDogsiOS](https://github.com/ibuhs/SleepingDogsiOS)
 
 Sleeping Dogs, United Front Games' open-world story of an undercover policeman in Hong Kong, from the menus through the start of its story. In a 16-minute first session on the phone, 95 of 96 ten-second windows held the game's 30 FPS cap, with about 1.7 processor cores in use. On a Mac the story ran on through its first fights to the collections in the night market, at the same rate among the crowds. The game is a single executable. Every launch that found a save crashed after the title screen, because the game opens its saves once under the name of the drive it runs from, and closing them took the disc away with them; the app now refuses that one name. As in Battle4iOS, the app builds the recorded shaders behind a progress screen at launch, in 3.6 seconds the first time.
+
+### [MarvelUltimateiOS](https://github.com/ibuhs/MarvelUltimateiOS)
+
+Marvel: Ultimate Alliance, the Gold Edition of Raven Software's team brawler, from the menus into its story. In a first session of under 3 minutes on the phone, the opening minute of play held 30 FPS with no frame over 48 ms. On a Mac all 76 zones and all 34 comic missions were loaded through the command console the developers left in the game, and fought in for about 30 seconds each without a crash, with ten different teams. The game is a single executable. It crashed while loading its first level, because the thread that streams sounds woke for requests that did not exist. Its frame limiter read the clock in a loop and kept a whole processor core busy; the app now lets it sleep and shows every picture for the same time. As in Battle4iOS, the app builds the recorded shaders behind a progress screen at launch, in 7.0 seconds the first time.
 
 ## Ports by other developers
 
