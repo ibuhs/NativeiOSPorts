@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-35-brightgreen)
+![Games](https://img.shields.io/badge/games-38-brightgreen)
 
 </div>
 
@@ -54,6 +54,9 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**HPDH1iOS**](https://github.com/ibuhs/HPDH1iOS) | Harry Potter and the Deathly Hallows Part 1 | 30 FPS, the game's cap, in movies; mean 29.6 in the opening of the story, level loads included | Direct Metal | Start of the story playable; every mission loads on a Mac; shaders built before the game starts |
 | [**HPDH2iOS**](https://github.com/ibuhs/HPDH2iOS) | Harry Potter and the Deathly Hallows: Part 2 | 30 FPS, the game's cap, in 44 of 45 windows of a 7.5-minute session, the first minute of play included | Direct Metal | Start of the story playable; every level loads on a Mac; shaders built before the game starts |
 | [**HPOPiOS**](https://github.com/ibuhs/HPOPiOS) | Harry Potter and the Order of the Phoenix | 30 FPS, the game's cap, in the first 3 minutes of a new adventure; 60 FPS in movies | Direct Metal | Start of the story playable; shaders built before the game starts |
+| [**KongiOS**](https://github.com/ibuhs/KongiOS) | Peter Jackson's King Kong | Mean 29.7 FPS in the opening chapters against the game's 30 FPS cap | Direct Metal | Opening chapters playable; shaders built before the game starts |
+| [**Skate3iOS**](https://github.com/ibuhs/Skate3iOS) | Skate 3 | 60 FPS, the game's cap, while skating | Direct Metal | Career and free skating playable; online features not available; shaders built before the game starts |
+| [**FightNight3iOS**](https://github.com/ibuhs/FightNight3iOS) | Fight Night Round 3 | 30 FPS, the game's cap, in all 17 gameplay windows | Direct Metal | Fights playable; career and training played on a Mac; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -194,6 +197,18 @@ Harry Potter and the Deathly Hallows: Part 2, from the menus into Gringotts. In 
 ### [HPOPiOS](https://github.com/ibuhs/HPOPiOS)
 
 Harry Potter and the Order of the Phoenix, from the menus into the start of the story. In a first session on the phone, the first 3 minutes of a new adventure held the game's 30 FPS cap and the movies ran at 60; on a Mac the story was played on through the dementor fight to the kitchen at Grimmauld Place. The game is a single executable. While a scene loads, it can queue sound commands faster than they are played and write past the end of the queue, which sometimes crashed it after the dementor fight; the app now makes it wait until there is room. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 0.5 s on a clean install.
+
+### [Skate3iOS](https://github.com/ibuhs/Skate3iOS)
+
+Skate 3, from the menus into the career and free skating. In a 5.5-minute session on the phone, with no shaders recorded beforehand, the 36 windows of skating averaged 59.9 FPS against the game's 60 FPS cap, with about one CPU core in use. On a Mac, 36 locations across the three districts were loaded and skated in one session. The game has two executables, the second a web browser for its online pages, which need Xbox LIVE. Two things had to be declared to the code generator: a switch with 643 cases, longer than it reads by default, and 22 tiny functions it had merged with the code after them. As in Battle4iOS, the app builds its stored shaders behind a progress screen at launch.
+
+### [FightNight3iOS](https://github.com/ibuhs/FightNight3iOS)
+
+Fight Night Round 3, from the menus into the ring. In two short sessions on the phone every gameplay window held the game's 30 FPS cap. On a Mac a career was started, trained for, fought over four rounds to the judges' scores and resumed after a relaunch. The game is a single executable. Its audio thread marked each buffer as handed over only after handing it over, which could stop the sound and leave a loading screen up for good; the app now sets the mark first. Crowds no longer crash the arena loader, which could not cope with an angle that came out as not a number. As in Battle4iOS, every shader recorded so far is built behind a progress screen when the app starts, in 1.8 seconds on the first launch.
+
+### [KongiOS](https://github.com/ibuhs/KongiOS)
+
+Peter Jackson's King Kong, an Xbox 360 launch title, from the menus through its opening chapters. On a warm phone they averaged 29.7 FPS against the game's 30 FPS cap, with less than half a processor core in use. The game is a single executable and needed no fix beyond the graphics library's wait for the GPU. It also shows what the recorded shaders are for: the same phone first played a build without any and met single pauses of up to a second, and with them the longest was 0.3 s, in a place not recorded yet. As in Battle4iOS, they are built behind a progress screen at launch, which took 9 s the first time.
 
 ## Ports by other developers
 
