@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-32-brightgreen)
+![Games](https://img.shields.io/badge/games-33-brightgreen)
 
 </div>
 
@@ -51,6 +51,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**InjusticeiOS**](https://github.com/ibuhs/InjusticeiOS) | Injustice: Gods Among Us Ultimate Edition | Measured on a Mac only: 60 FPS in most fight windows | Direct Metal | Fights playable on a Mac |
 | [**HPHBPiOS**](https://github.com/ibuhs/HPHBPiOS) | Harry Potter and the Half-Blood Prince | 30 FPS, the game's cap, in all 20 gameplay windows; 60 FPS in movies | Direct Metal | Opening of the story playable; shaders built before the game starts |
 | [**HPDH2iOS**](https://github.com/ibuhs/HPDH2iOS) | Harry Potter and the Deathly Hallows: Part 2 | 30 FPS, the game's cap, in 44 of 45 windows of a 7.5-minute session, the first minute of play included | Direct Metal | Start of the story playable; every level loads on a Mac; shaders built before the game starts |
+| [**HPOPiOS**](https://github.com/ibuhs/HPOPiOS) | Harry Potter and the Order of the Phoenix | 30 FPS, the game's cap, in the first 3 minutes of a new adventure; 60 FPS in movies | Direct Metal | Start of the story playable; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -179,6 +180,10 @@ Harry Potter and the Half-Blood Prince, from the menus into the opening of the s
 ### [HPDH2iOS](https://github.com/ibuhs/HPDH2iOS)
 
 Harry Potter and the Deathly Hallows: Part 2, from the menus into Gringotts. In a first session on the phone the menus, the movies and the first 50 seconds of play held the game's 30 FPS cap. On a Mac every story level was loaded, from Gringotts to the credits, by playing a little of each mission and then calling a mission-complete command the developers left in the executable; no mission has been played through. That run also recorded the shaders, and the phone met none that were missing. The game is a single executable. Besides its C runtime's error jumps and the graphics library's wait for the GPU, it needed one change: every movie opened with a green picture, because the player drew its video textures before the first one was decoded, and they now start black. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch: 2.9 s on a clean install.
+
+### [HPOPiOS](https://github.com/ibuhs/HPOPiOS)
+
+Harry Potter and the Order of the Phoenix, from the menus into the start of the story. In a first session on the phone, the first 3 minutes of a new adventure held the game's 30 FPS cap and the movies ran at 60; on a Mac the story was played on through the dementor fight to the kitchen at Grimmauld Place. The game is a single executable. While a scene loads, it can queue sound commands faster than they are played and write past the end of the queue, which sometimes crashed it after the dementor fight; the app now makes it wait until there is room. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 0.5 s on a clean install.
 
 ## Ports by other developers
 
