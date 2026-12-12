@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-9-brightgreen)
+![Games](https://img.shields.io/badge/games-27-brightgreen)
 
 </div>
 
@@ -28,6 +28,24 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**CODMW3iOS**](https://github.com/ibuhs/CODMW3iOS) | Call of Duty: Modern Warfare 3 | 60 FPS, the game's cap, in menus and most mission windows | Direct Metal | Campaign playable; multiplayer not available |
 | [**APF2K8iOS**](https://github.com/ibuhs/APF2K8iOS) | All-Pro Football 2K8 | 60 FPS on the title screen; 40–55 FPS in the attract-mode demo game | Direct Metal | Games mostly playable, with hiccups |
 | [**POPTFSiOS**](https://github.com/ibuhs/POPTFSiOS) | Prince of Persia: The Forgotten Sands | 30 FPS, the game's cap, outside shader compiles | Direct Metal | Boots into the opening level |
+| [**FSTREETiOS**](https://github.com/ibuhs/FSTREETiOS) | FIFA Street (2012) | 60 FPS, the game's cap, in matches | Direct Metal | 5-a-side matches playable |
+| [**TKNiOS**](https://github.com/ibuhs/TKNiOS) | Tekken 6 | 60 FPS, the game's cap, in 29 of 47 windows; 55–59 FPS in the rest | Direct Metal | Fights playable; shaders built before the game starts |
+| [**FStreet3iOS**](https://github.com/ibuhs/FStreet3iOS) | FIFA Street 3 | 56–60 FPS in matches, outside shader compiles | Direct Metal | Matches playable |
+| [**Battle4iOS**](https://github.com/ibuhs/Battle4iOS) | Battlefield 4 | 30 FPS, the game's cap, in menus; 24–30 FPS in the campaign | Direct Metal | Campaign's first mission playable; multiplayer not available |
+| [**Fallout3iOS**](https://github.com/ibuhs/Fallout3iOS) | Fallout 3 | 30 FPS, the game's cap, outside shader compiles | Direct Metal | Vault 101 childhood playable, to the 10th birthday |
+| [**Battle3iOS**](https://github.com/ibuhs/Battle3iOS) | Battlefield 3 | 27.5–30 FPS in the campaign, mean 29.6, against the game's 30 FPS cap | Direct Metal | Campaign's first mission playable; multiplayer not available |
+| [**MKombatiOS**](https://github.com/ibuhs/MKombatiOS) | Mortal Kombat Komplete Edition | 60 FPS, the game's cap, in the menus and 11 of 19 match windows; 31–59 FPS in the rest | Direct Metal | Arcade Ladder matches playable; shaders built before the game starts |
+| [**BatmanACiOS**](https://github.com/ibuhs/BatmanACiOS) | Batman: Arkham City Game of the Year Edition | 30 FPS, the game's cap, in 22 of 27 windows of a Catwoman episode; 28.8–29.8 FPS in the rest | Direct Metal | Catwoman episode playable; Disc 2 add-ons installed by the app; shaders built before the game starts |
+| [**NFSRuniOS**](https://github.com/ibuhs/NFSRuniOS) | Need for Speed: The Run | 28.5–30 FPS in the opening stage, mean 29.7, against the game's 30 FPS cap | Direct Metal | Story mode's opening stage playable; shaders built before the game starts |
+| [**NFSMWiOS**](https://github.com/ibuhs/NFSMWiOS) | Need for Speed: Most Wanted (2005) | 60 FPS, the game's cap, in the menus and 32 of 38 race windows; 57.7–59.2 FPS in the rest | Direct Metal | Races playable; shaders built before the game starts |
+| [**Left4Dead2iOS**](https://github.com/ibuhs/Left4Dead2iOS) | Left 4 Dead 2 | 29.5–30 FPS against the game's 30 FPS cap in the menus and 17 of 18 gameplay windows; 28 FPS in the other | Direct Metal | Single Player campaign playable; shaders built before the game starts |
+| [**WWE2K17iOS**](https://github.com/ibuhs/WWE2K17iOS) | WWE 2K17 | 60 FPS, the game's cap, in the menus and 38 of 42 match windows; 58.9–59.6 FPS in the rest | Direct Metal | One on One matches playable; shaders built before the game starts |
+| [**Prototype2iOS**](https://github.com/ibuhs/Prototype2iOS) | Prototype 2 | Mean 29.6 FPS outside movies in a 9-minute session, against the game's 30 FPS cap | Direct Metal | Start of the story playable; shaders built before the game starts |
+| [**CODGhostsiOS**](https://github.com/ibuhs/CODGhostsiOS) | Call of Duty: Ghosts | Mean 59.6 FPS over the first 22 minutes of play against the game's 60 FPS cap; 34–60 FPS in scenes whose shaders were being built | Direct Metal | Campaign's opening mission playable; multiplayer not available; shaders built before the game starts |
+| [**MEffect3iOS**](https://github.com/ibuhs/MEffect3iOS) | Mass Effect 3 | 30 FPS, the game's cap, in 43 of 53 windows of the Prologue, mean 29.7 | Direct Metal | Prologue playable; both discs, changed by the app; shaders built before the game starts |
+| [**GTAIViOS**](https://github.com/ibuhs/GTAIViOS) | Grand Theft Auto IV | 30 FPS, the rate the game asks for, in 21 of 22 windows; 29.7 FPS in the other | Direct Metal | Opening playable to the first save; shaders built before the game starts |
+| [**MPayne3iOS**](https://github.com/ibuhs/MPayne3iOS) | Max Payne 3 | 33 FPS, unevenly paced, in the session measured; the app now paces the game at an even 30 FPS, measured on a Mac | Direct Metal | Chapter 1 playable; both discs, changed by the app; shaders built before the game starts |
+| [**InjusticeiOS**](https://github.com/ibuhs/InjusticeiOS) | Injustice: Gods Among Us Ultimate Edition | Measured on a Mac only: 60 FPS in most fight windows | Direct Metal | Fights playable on a Mac |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -64,6 +82,78 @@ All-Pro Football 2K8, mostly playable on the phone, with hiccups. In the attract
 ### [POPTFSiOS](https://github.com/ibuhs/POPTFSiOS)
 
 Prince of Persia: The Forgotten Sands, from the menus into the opening level at the game's 30 FPS cap on a hot phone, apart from new shaders compiling. One function's tail, placed after the next function, had to be declared to the code generator. Scenery flickered on the phone because the renderer answered the game's occlusion queries with guesses; the app now has it wait for the GPU's real counts.
+
+### [FSTREETiOS](https://github.com/ibuhs/FSTREETiOS)
+
+FIFA Street (2012), from the menus into 5-a-side matches at the game's 60 FPS cap on a hot phone. The game itself lives in a DLL that a small launcher loads, so the launcher's function table had to move out of the DLL's way, and two code blocks the compiler shared between functions were declared to the code generator. The crowd drew as magenta figures in a match whose shaders were not yet built, because the renderer drew it through a colourless stand-in; the app now compiles each shader when it is first needed.
+
+### [TKNiOS](https://github.com/ibuhs/TKNiOS)
+
+Tekken 6, with Practice on all 16 stages, Arcade and the campaign's first level played on the Mac. On a hot phone it held the game's 60 FPS cap for most of a 4-minute session, the rest at 55–59 FPS. Every shader recorded on the Mac (all 16 stages and the campaign's first level) is built behind a progress screen before the game starts, which took 14 seconds on the phone. Three table dispatches that the code generator took for jump tables are replaced. The game wakes its waiting threads by pulsing events, which the runtime can miss, and froze three ways until those waits were made to check again or the signal made to stay set.
+
+### [FStreet3iOS](https://github.com/ibuhs/FStreet3iOS)
+
+FIFA Street 3, from the menus into a match on a hot phone. In about three and a half minutes of a match it ran at 56–60 FPS, with a mean of 58, outside shader compiles; the title screen holds 60 FPS. The game is a single executable and needed only its C runtime's `setjmp` and `longjmp` mapped.
+
+### [Battle4iOS](https://github.com/ibuhs/Battle4iOS)
+
+Battlefield 4's campaign, from the menus into its first mission, Baku. On a hot phone the mission ran at 24–30 FPS, with a mean of 28; the game's own threads keep more than four of the phone's six cores busy. The game is a launcher and three modules translated separately. Its job system needed a lock around free lists the recompiled code cannot update atomically, and the app installs the HD Content package from Disc 1 itself, through a runtime change that streams packages too large to map on iOS. Every shader recorded so far is built behind a progress screen at launch, and new ones are compiled before their first draw instead of being skipped.
+
+### [Fallout3iOS](https://github.com/ibuhs/Fallout3iOS)
+
+Fallout 3, from a new game through the Vault 101 childhood to the 10th birthday party. In a 19-minute first session on a hot phone it held the game's 30 FPS cap in 100 of 114 windows; the others were at 26.9–29.8 FPS, half of them while new shaders compiled. The game needed no title-specific code at all. The runtime answers the character-name prompt with the game's default name, because its keyboard dialog cannot be worked by touch.
+
+### [Battle3iOS](https://github.com/ibuhs/Battle3iOS)
+
+Battlefield 3's campaign, from the menus through its first mission, Semper Fidelis, to the load of the next. On a hot phone the mission ran at 27.5–30 FPS, with a mean of 29.6, against the game's 30 FPS cap. It is built like Battle4iOS: a launcher and three modules translated separately, the HD Content package from Disc 1 installed by the app, and stored shaders built at launch. Skipping the intro movie froze the game until the host's copies of the game's events were kept in step with the game's own writes to them, and starting the campaign asked for Disc 2 until the app answered that the disc is in the drive.
+
+### [MKombatiOS](https://github.com/ibuhs/MKombatiOS)
+
+Mortal Kombat Komplete Edition, from the menus into Arcade Ladder matches. On a hot phone the menus and 11 of 19 windows of a match held the game's 60 FPS cap. The game is a single executable; it needed its C runtime's error jumps mapped and its Xbox fiber routines replaced with the runtime's native ones, and nothing else. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 11 s on a clean install, 0.1 s afterwards.
+
+### [BatmanACiOS](https://github.com/ibuhs/BatmanACiOS)
+
+Batman: Arkham City Game of the Year Edition. On a warm phone a Catwoman episode held the game's 30 FPS cap in 22 of 27 windows and stayed at 28.8 FPS or above in the rest; on a Mac the story ran from a new game through the prologue to the first fight in the city. The game runs from Disc 1 and needed only its C runtime's error jumps mapped. The app installs the add-ons from Disc 2 at the first launch. The game found them only after a hook held its content call open until the runtime had mounted each package, because the runtime read the package's drive name from game memory that had been reused by then. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 12.8 s on the first launch.
+
+### [NFSRuniOS](https://github.com/ibuhs/NFSRuniOS)
+
+Need for Speed: The Run, from the menus into the opening stage of The Run. On a hot phone gameplay ran at 28.5–30 FPS, with a mean of 29.7, against the game's 30 FPS cap; on a Mac the story ran on to the race to Nob Hill in San Francisco at 30 FPS. It runs on the same Frostbite 2 engine as Battle3iOS and is built the same way, from a launcher and three modules translated separately, but needs no HD Content package or second disc. Skipping the intro movie froze the game for the same reason as in Battlefield 3, and the same event hooks fixed it. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 10.0 s on a clean install, 0.2 s afterwards.
+
+### [NFSMWiOS](https://github.com/ibuhs/NFSMWiOS)
+
+Need for Speed: Most Wanted (2005), from the menus into races. On a cool phone the menus and 32 of 38 windows of two races held the game's 60 FPS cap, and the rest stayed at 57.7 FPS or above; on a Mac the Career ran through its opening races. The game is a single executable. Besides its C runtime's error jumps, it needed two of its waiting loops to give up the CPU instead of spinning, and memory fences on its render command queue: the Xbox processor kept the queue's stores in order, the iPhone's does not, and the render thread read a command before it was written. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 1.2 s on a clean install, 0.1 s afterwards.
+
+### [Left4Dead2iOS](https://github.com/ibuhs/Left4Dead2iOS)
+
+Left 4 Dead 2, from the menus into the Single Player campaign. On the phone the menus and 17 of 18 gameplay windows held the game's 30 FPS cap, with a mean of 29.7 in gameplay; on a Mac the first map of each of the five campaigns loaded and ran at 29.5–30 FPS in most windows. The Source engine comes as a launcher and 21 DLLs, each translated separately and loaded as a native library. One DLL's function table had to move out of another's way, two engine start-up functions use a floating-point instruction the code generator cannot translate and were replaced, and the runtime's title memory cap was removed, because the game went over it while loading its second map. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 6.6 s on a clean install, 0.2 s afterwards.
+
+### [WWE2K17iOS](https://github.com/ibuhs/WWE2K17iOS)
+
+WWE 2K17, from the menus into One on One matches. On the phone the menus and 38 of 42 windows of a match held the game's 60 FPS cap, and the rest stayed at 58.9 FPS or above; on a Mac a Normal match at WrestleMania and a Hell in a Cell match, both with entrances, ran to the result screen. The game is a single executable. Besides its C runtime's error jumps, it needed one change: the graphics library's wait for the GPU spun a whole core, so it now gives up the CPU and then sleeps in short steps, which brought that thread from about 90% of a core to about 10% at the same frame rate. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 2.6 s on a clean install, 0.1 s afterwards.
+
+### [Prototype2iOS](https://github.com/ibuhs/Prototype2iOS)
+
+Prototype 2, from a new game into the start of the story. On a hot phone, a 9-minute session averaged 29.6 FPS outside movies against the game's 30 FPS cap; the game itself caps some scenes at 20 FPS. It is a single executable. It needed its error jumps and stack-switching fibers mapped to the runtime, the runtime's memory limit lifted, and the graphics library's wait for the GPU changed to sleep instead of spinning. Every recorded shader is built before the game starts, behind a progress screen.
+
+### [CODGhostsiOS](https://github.com/ibuhs/CODGhostsiOS)
+
+Call of Duty: Ghosts, from the menus into the campaign's opening mission, including its space station section. On the phone the first 22 minutes of play averaged 59.6 FPS against the game's 60 FPS cap; scenes played for the first time ran slower while their shaders were built, and one section averaged 57.9 FPS the first time and 59.3 the second. The game moves textures around its memory pool with overlapping GPU copies that rely on the console running them in order; splitting those into ordered pieces removed black rectangles from trees and bushes. The app installs the Install Disc's content itself. Multiplayer and Squads are a separate executable that the runtime cannot start. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 6.5 s on a clean install, 0.2 s afterwards.
+
+### [MEffect3iOS](https://github.com/ibuhs/MEffect3iOS)
+
+Mass Effect 3, from a new game through the Prologue in Vancouver. In a 10-minute first session on the phone the Prologue held the game's 30 FPS cap in 43 of 53 windows, with a mean of 29.7; two windows near the end fell to about 24 FPS. Both discs carry the same executable, so one build runs either, and the app changes discs itself when the game asks, which has been tested on a Mac from Disc 2 to Disc 1. Besides its C runtime's error jumps, the game needed its rendering thread to sleep while it waits for the GPU's occlusion answers, which brought that thread from a whole core to under a fifth of one on the Mac at the same frame rate. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 5.5 s on a clean install, 0.2 s afterwards.
+
+### [GTAIViOS](https://github.com/ibuhs/GTAIViOS)
+
+Grand Theft Auto IV, from a new game to the first save. On a phone that was already hot, 21 of 22 windows ran at 30 FPS and the other at 29.7. An earlier build ran the city at 36–42 FPS and looked worse: the game asks for 30 FPS but then overrides itself, so pictures stayed on screen for uneven times. The port restores the even interval, and lets the render thread sleep where it used to spin. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch.
+
+### [MPayne3iOS](https://github.com/ibuhs/MPayne3iOS)
+
+Max Payne 3, from a new game into Chapter 1. In a 17-minute first session on the phone it ran at 33 FPS, which a 60 Hz display cannot show evenly: the game asks for 30 FPS and then overrides itself, as in Grand Theft Auto IV. The port now holds every picture for two refreshes, and on a Mac that gives an even 30 FPS. Both discs carry the same code, so one build runs either, and the app changes discs itself when the game asks, which has been tested on a Mac from Disc 2 to Disc 1. The game needed nothing else. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 5.1 s on a clean install.
+
+### [InjusticeiOS](https://github.com/ibuhs/InjusticeiOS)
+
+Injustice: Gods Among Us Ultimate Edition, from the menus into fights. On a Mac, fights ran at 60 FPS in most windows, with dips while new shaders compiled. The game is a single executable. Its scripting runs on Xbox fibers, which translated code cannot switch between in place, so the game's fiber routines are replaced with the runtime's native ones, and one function whose tail sits inside its neighbour had to be declared to the code generator.
 
 ## Ports by other developers
 
