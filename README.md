@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-42-brightgreen)
+![Games](https://img.shields.io/badge/games-43-brightgreen)
 
 </div>
 
@@ -61,6 +61,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**NCA14iOS**](https://github.com/ibuhs/NCA14iOS) | NCAA Football 14 | 60 FPS during plays, 30 FPS in replays and close-ups, the game's own rates | Direct Metal | Matches playable; Road to Glory and offline Dynasty opened on a Mac; online features not available; shaders built before the game starts |
 | [**SleepingDogsiOS**](https://github.com/ibuhs/SleepingDogsiOS) | Sleeping Dogs | 30 FPS, the game's cap, in 95 of 96 windows of a 16-minute session | Direct Metal | Start of the story playable, on to the night market on a Mac; online features not available; shaders built before the game starts |
 | [**MarvelUltimateiOS**](https://github.com/ibuhs/MarvelUltimateiOS) | Marvel: Ultimate Alliance (Gold Edition) | 30 FPS in the first minute of the story; up to 60 FPS in menus and movies | Direct Metal | Start of the story playable; every zone and comic mission loads on a Mac; online features not available; shaders built before the game starts |
+| [**SpecOpsiOS**](https://github.com/ibuhs/SpecOpsiOS) | Spec Ops: The Line | 30 FPS, the game's cap, in the prologue and first chapter (mean 30.0) | Direct Metal | Start of the campaign playable; every campaign map opened on a Mac; online features not available; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -229,6 +230,10 @@ Sleeping Dogs, United Front Games' open-world story of an undercover policeman i
 ### [MarvelUltimateiOS](https://github.com/ibuhs/MarvelUltimateiOS)
 
 Marvel: Ultimate Alliance, the Gold Edition of Raven Software's team brawler, from the menus into its story. In a first session of under 3 minutes on the phone, the opening minute of play held 30 FPS with no frame over 48 ms. On a Mac all 76 zones and all 34 comic missions were loaded through the command console the developers left in the game, and fought in for about 30 seconds each without a crash, with ten different teams. The game is a single executable. It crashed while loading its first level, because the thread that streams sounds woke for requests that did not exist. Its frame limiter read the clock in a loop and kept a whole processor core busy; the app now lets it sleep and shows every picture for the same time. As in Battle4iOS, the app builds the recorded shaders behind a progress screen at launch, in 7.0 seconds the first time.
+
+### [SpecOpsiOS](https://github.com/ibuhs/SpecOpsiOS)
+
+Spec Ops: The Line, Yager's third-person shooter on Unreal Engine 3, from the menus through the prologue into its first chapter. In a 12-minute first session on a warm phone, play averaged 30.0 FPS, the game's cap, with about 1.2 processor cores in use. On a Mac every campaign map was opened at the checkpoints the developers left in the level scripts, up to the epilogue, and the shaders recorded. The game is a single executable. Its scripts rely on a console's loading times: levels that loaded in under a second left the title screen on its loading circle and the fifth chapter on a black screen, each waiting for something that had been asked for too early. The app now makes those requests again. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 48 seconds the first time.
 
 ## Ports by other developers
 
