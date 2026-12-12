@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-34-brightgreen)
+![Games](https://img.shields.io/badge/games-35-brightgreen)
 
 </div>
 
@@ -51,6 +51,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**BattlefieldHardlineiOS**](https://github.com/ibuhs/BattlefieldHardlineiOS) | Battlefield Hardline | 28–29 FPS in the Prologue, mean 28.2, against the game's 30 FPS cap | Direct Metal | Prologue playable; multiplayer not available; shaders built before the game starts |
 | [**InjusticeiOS**](https://github.com/ibuhs/InjusticeiOS) | Injustice: Gods Among Us Ultimate Edition | Measured on a Mac only: 60 FPS in most fight windows | Direct Metal | Fights playable on a Mac |
 | [**HPHBPiOS**](https://github.com/ibuhs/HPHBPiOS) | Harry Potter and the Half-Blood Prince | 30 FPS, the game's cap, in all 20 gameplay windows; 60 FPS in movies | Direct Metal | Opening of the story playable; shaders built before the game starts |
+| [**HPDH1iOS**](https://github.com/ibuhs/HPDH1iOS) | Harry Potter and the Deathly Hallows Part 1 | 30 FPS, the game's cap, in movies; mean 29.6 in the opening of the story, level loads included | Direct Metal | Start of the story playable; every mission loads on a Mac; shaders built before the game starts |
 | [**HPDH2iOS**](https://github.com/ibuhs/HPDH2iOS) | Harry Potter and the Deathly Hallows: Part 2 | 30 FPS, the game's cap, in 44 of 45 windows of a 7.5-minute session, the first minute of play included | Direct Metal | Start of the story playable; every level loads on a Mac; shaders built before the game starts |
 | [**HPOPiOS**](https://github.com/ibuhs/HPOPiOS) | Harry Potter and the Order of the Phoenix | 30 FPS, the game's cap, in the first 3 minutes of a new adventure; 60 FPS in movies | Direct Metal | Start of the story playable; shaders built before the game starts |
 
@@ -181,6 +182,10 @@ Injustice: Gods Among Us Ultimate Edition, from the menus into fights. On a Mac,
 ### [HPHBPiOS](https://github.com/ibuhs/HPHBPiOS)
 
 Harry Potter and the Half-Blood Prince, from the menus into the opening of the story. On a hot phone every gameplay window held the game's 30 FPS cap and its movies ran at 60; on a Mac the story was played on to the walk up to the castle. The game is a single executable. Its main and drawing threads pass one semaphore back and forth, and each could take back its own signal, which left a black screen at boot and a crash after movies; the app now gives each signal to the thread that was waiting. Two waits that spun a core now sleep. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 1.8 s on a clean install, 0.1 s afterwards.
+
+### [HPDH1iOS](https://github.com/ibuhs/HPDH1iOS)
+
+Harry Potter and the Deathly Hallows Part 1, from the menus into the opening of the story. In a first session on the phone the movies held the game's 30 FPS cap, and about 5.5 minutes of play averaged 29.6 FPS, with 27 of 34 windows at the cap and pauses of up to 1.7 s in the others. On a Mac all 15 local challenges and every story mission, up to the credits, were loaded and played for a few seconds through the mission loader the developers left in the executable; no mission after the opening has been played through. The game is a single executable. It sizes its own memory pool from the memory it is told is free, and the runtime's usual limit made one challenge run out and crash, so the app lifts that limit. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch: 4.2 s on a clean install.
 
 ### [HPDH2iOS](https://github.com/ibuhs/HPDH2iOS)
 
