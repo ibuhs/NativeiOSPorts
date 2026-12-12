@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-28-brightgreen)
+![Games](https://img.shields.io/badge/games-29-brightgreen)
 
 </div>
 
@@ -42,6 +42,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**WWE2K17iOS**](https://github.com/ibuhs/WWE2K17iOS) | WWE 2K17 | 60 FPS, the game's cap, in the menus and 38 of 42 match windows; 58.9–59.6 FPS in the rest | Direct Metal | One on One matches playable; shaders built before the game starts |
 | [**Prototype2iOS**](https://github.com/ibuhs/Prototype2iOS) | Prototype 2 | Mean 29.6 FPS outside movies in a 9-minute session, against the game's 30 FPS cap | Direct Metal | Start of the story playable; shaders built before the game starts |
 | [**CODGhostsiOS**](https://github.com/ibuhs/CODGhostsiOS) | Call of Duty: Ghosts | Mean 59.6 FPS over the first 22 minutes of play against the game's 60 FPS cap; 34–60 FPS in scenes whose shaders were being built | Direct Metal | Campaign's opening mission playable; multiplayer not available; shaders built before the game starts |
+| [**CODBlackOPSIIiOS**](https://github.com/ibuhs/CODBlackOPSIIiOS) | Call of Duty: Black Ops II | Mean 54.9 FPS over the first 6 minutes of the first mission against the game's 60 FPS cap; 44–60 FPS in its battle | Direct Metal | Campaign's first mission playable; Multiplayer and Zombies not available; shaders built before the game starts |
 | [**MEffect3iOS**](https://github.com/ibuhs/MEffect3iOS) | Mass Effect 3 | 30 FPS, the game's cap, in 43 of 53 windows of the Prologue, mean 29.7 | Direct Metal | Prologue playable; both discs, changed by the app; shaders built before the game starts |
 | [**GTAIViOS**](https://github.com/ibuhs/GTAIViOS) | Grand Theft Auto IV | 30 FPS, the rate the game asks for, in 21 of 22 windows; 29.7 FPS in the other | Direct Metal | Opening playable to the first save; shaders built before the game starts |
 | [**MPayne3iOS**](https://github.com/ibuhs/MPayne3iOS) | Max Payne 3 | 33 FPS, unevenly paced, in the session measured; the app now paces the game at an even 30 FPS, measured on a Mac | Direct Metal | Chapter 1 playable; both discs, changed by the app; shaders built before the game starts |
@@ -135,6 +136,10 @@ WWE 2K17, from the menus into One on One matches. On the phone the menus and 38 
 ### [Prototype2iOS](https://github.com/ibuhs/Prototype2iOS)
 
 Prototype 2, from a new game into the start of the story. On a hot phone, a 9-minute session averaged 29.6 FPS outside movies against the game's 30 FPS cap; the game itself caps some scenes at 20 FPS. It is a single executable. It needed its error jumps and stack-switching fibers mapped to the runtime, the runtime's memory limit lifted, and the graphics library's wait for the GPU changed to sleep instead of spinning. Every recorded shader is built before the game starts, behind a progress screen.
+
+### [CODBlackOPSIIiOS](https://github.com/ibuhs/CODBlackOPSIIiOS)
+
+Call of Duty: Black Ops II, from the menus into the campaign's first mission. On the phone its opening averaged 59.3 FPS against the game's 60 FPS cap, and the battle after it 51.6. The game wakes its worker threads once for every job it queues, and the runtime slept briefly each time, which took more than half of the main thread; replacing that one event with a host condition variable removed the cost. The game writes a checkpoint to storage only on **Save and Quit**. Multiplayer and Zombies are a separate executable that the runtime cannot start. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 16.6 s on a clean install, 0.2 s afterwards.
 
 ### [CODGhostsiOS](https://github.com/ibuhs/CODGhostsiOS)
 
