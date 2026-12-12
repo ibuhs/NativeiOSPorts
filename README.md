@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-33-brightgreen)
+![Games](https://img.shields.io/badge/games-34-brightgreen)
 
 </div>
 
@@ -48,6 +48,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MPayne3iOS**](https://github.com/ibuhs/MPayne3iOS) | Max Payne 3 | 33 FPS, unevenly paced, in the session measured; the app now paces the game at an even 30 FPS, measured on a Mac | Direct Metal | Chapter 1 playable; both discs, changed by the app; shaders built before the game starts |
 | [**BadCompanyiOS**](https://github.com/ibuhs/BadCompanyiOS) | Battlefield: Bad Company | 30 FPS, the game's cap, in 66 of 78 windows of the first mission, mean 29.8 | Direct Metal | First mission playable; the whole campaign's shaders generated from the disc and built before the game starts |
 | [**BadCompany2iOS**](https://github.com/ibuhs/BadCompany2iOS) | Battlefield: Bad Company 2 | Mean 29.8 FPS in the first mission against the game's 30 FPS cap | Direct Metal | First mission playable; multiplayer not available; shaders built before the game starts |
+| [**BattlefieldHardlineiOS**](https://github.com/ibuhs/BattlefieldHardlineiOS) | Battlefield Hardline | 28–29 FPS in the Prologue, mean 28.2, against the game's 30 FPS cap | Direct Metal | Prologue playable; multiplayer not available; shaders built before the game starts |
 | [**InjusticeiOS**](https://github.com/ibuhs/InjusticeiOS) | Injustice: Gods Among Us Ultimate Edition | Measured on a Mac only: 60 FPS in most fight windows | Direct Metal | Fights playable on a Mac |
 | [**HPHBPiOS**](https://github.com/ibuhs/HPHBPiOS) | Harry Potter and the Half-Blood Prince | 30 FPS, the game's cap, in all 20 gameplay windows; 60 FPS in movies | Direct Metal | Opening of the story playable; shaders built before the game starts |
 | [**HPDH2iOS**](https://github.com/ibuhs/HPDH2iOS) | Harry Potter and the Deathly Hallows: Part 2 | 30 FPS, the game's cap, in 44 of 45 windows of a 7.5-minute session, the first minute of play included | Direct Metal | Start of the story playable; every level loads on a Mac; shaders built before the game starts |
@@ -168,6 +169,10 @@ Battlefield: Bad Company, from the menus into the first mission. In a 13-minute 
 ### [BadCompany2iOS](https://github.com/ibuhs/BadCompany2iOS)
 
 Battlefield: Bad Company 2, from the menus into its first mission, Operation Aurora. In a five-minute session on a warm phone the mission ran at a mean of 29.8 FPS against the game's 30 FPS cap, with single pauses of up to 0.3 s while new shaders compiled. The game is a launcher and two modules translated separately, and shares enough code with Battlefield 3 that the same event fix went in before the first run. An earlier session fell to 23 FPS for 25 seconds with neither the processor nor the GPU looking busy; the app now tells iOS which of the game's threads the screen is waiting on, and the next session had no such drop.
+
+### [BattlefieldHardlineiOS](https://github.com/ibuhs/BattlefieldHardlineiOS)
+
+Battlefield Hardline's campaign, from the menus into its Prologue, which ran at a mean of 28.2 FPS on a phone that was still cool, against the game's 30 FPS cap. It is built like Battle4iOS: a launcher and three modules translated separately, and HD Content packages from Disc 1 installed by the app. In the first build cutscenes fell behind their sound, because the game's movie player can only advance one picture per game frame when it has two to work with; the app gives it five, and picture and sound now stay together at any frame rate. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch.
 
 ### [InjusticeiOS](https://github.com/ibuhs/InjusticeiOS)
 
