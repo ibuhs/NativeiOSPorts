@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-30-brightgreen)
+![Games](https://img.shields.io/badge/games-31-brightgreen)
 
 </div>
 
@@ -49,6 +49,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**BadCompanyiOS**](https://github.com/ibuhs/BadCompanyiOS) | Battlefield: Bad Company | 30 FPS, the game's cap, in 66 of 78 windows of the first mission, mean 29.8 | Direct Metal | First mission playable; the whole campaign's shaders generated from the disc and built before the game starts |
 | [**BadCompany2iOS**](https://github.com/ibuhs/BadCompany2iOS) | Battlefield: Bad Company 2 | Mean 29.8 FPS in the first mission against the game's 30 FPS cap | Direct Metal | First mission playable; multiplayer not available; shaders built before the game starts |
 | [**InjusticeiOS**](https://github.com/ibuhs/InjusticeiOS) | Injustice: Gods Among Us Ultimate Edition | Measured on a Mac only: 60 FPS in most fight windows | Direct Metal | Fights playable on a Mac |
+| [**HPHBPiOS**](https://github.com/ibuhs/HPHBPiOS) | Harry Potter and the Half-Blood Prince | 30 FPS, the game's cap, in all 20 gameplay windows; 60 FPS in movies | Direct Metal | Opening of the story playable; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -169,6 +170,10 @@ Battlefield: Bad Company 2, from the menus into its first mission, Operation Aur
 ### [InjusticeiOS](https://github.com/ibuhs/InjusticeiOS)
 
 Injustice: Gods Among Us Ultimate Edition, from the menus into fights. On a Mac, fights ran at 60 FPS in most windows, with dips while new shaders compiled. The game is a single executable. Its scripting runs on Xbox fibers, which translated code cannot switch between in place, so the game's fiber routines are replaced with the runtime's native ones, and one function whose tail sits inside its neighbour had to be declared to the code generator.
+
+### [HPHBPiOS](https://github.com/ibuhs/HPHBPiOS)
+
+Harry Potter and the Half-Blood Prince, from the menus into the opening of the story. On a hot phone every gameplay window held the game's 30 FPS cap and its movies ran at 60; on a Mac the story was played on to the walk up to the castle. The game is a single executable. Its main and drawing threads pass one semaphore back and forth, and each could take back its own signal, which left a black screen at boot and a crash after movies; the app now gives each signal to the thread that was waiting. Two waits that spun a core now sleep. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 1.8 s on a clean install, 0.1 s afterwards.
 
 ## Ports by other developers
 
