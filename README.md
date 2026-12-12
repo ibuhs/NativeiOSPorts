@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-38-brightgreen)
+![Games](https://img.shields.io/badge/games-40-brightgreen)
 
 </div>
 
@@ -57,6 +57,8 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**KongiOS**](https://github.com/ibuhs/KongiOS) | Peter Jackson's King Kong | Mean 29.7 FPS in the opening chapters against the game's 30 FPS cap | Direct Metal | Opening chapters playable; shaders built before the game starts |
 | [**Skate3iOS**](https://github.com/ibuhs/Skate3iOS) | Skate 3 | 60 FPS, the game's cap, while skating | Direct Metal | Career and free skating playable; online features not available; shaders built before the game starts |
 | [**FightNight3iOS**](https://github.com/ibuhs/FightNight3iOS) | Fight Night Round 3 | 30 FPS, the game's cap, in all 17 gameplay windows | Direct Metal | Fights playable; career and training played on a Mac; shaders built before the game starts |
+| [**WolfensteiniOS**](https://github.com/ibuhs/WolfensteiniOS) | Wolfenstein (2009) | 30 FPS, the game's cap, in 91 of 92 windows of the opening mission; 29.8 FPS in the other | Direct Metal | Opening mission playable from start to finish; every campaign map loads on a Mac; multiplayer not available; shaders built before the game starts |
+| [**NCA14iOS**](https://github.com/ibuhs/NCA14iOS) | NCAA Football 14 | 60 FPS during plays, 30 FPS in replays and close-ups, the game's own rates | Direct Metal | Matches playable; Road to Glory and offline Dynasty opened on a Mac; online features not available; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -209,6 +211,14 @@ Fight Night Round 3, from the menus into the ring. In two short sessions on the 
 ### [KongiOS](https://github.com/ibuhs/KongiOS)
 
 Peter Jackson's King Kong, an Xbox 360 launch title, from the menus through its opening chapters. On a warm phone they averaged 29.7 FPS against the game's 30 FPS cap, with less than half a processor core in use. The game is a single executable and needed no fix beyond the graphics library's wait for the GPU. It also shows what the recorded shaders are for: the same phone first played a build without any and met single pauses of up to a second, and with them the longest was 0.3 s, in a place not recorded yet. As in Battle4iOS, they are built behind a progress screen at launch, which took 9 s the first time.
+
+### [WolfensteiniOS](https://github.com/ibuhs/WolfensteiniOS)
+
+Wolfenstein, Raven Software's 2009 shooter on id Tech 4, from the menus through its opening mission. In one 15-minute run on the phone the train station mission averaged 30.0 FPS, the game's cap, with about one processor core in use and the phone still cool. The campaign is a single executable and needed no fix beyond the graphics library's wait for the GPU; multiplayer is a second executable that is not translated. The retail game still contains the engine's console commands, so on a Mac all 23 campaign maps were loaded through them and their shaders recorded. As in Battle4iOS, the app builds the recorded shaders behind a progress screen at launch, in 1.7 seconds the first time.
+
+### [NCA14iOS](https://github.com/ibuhs/NCA14iOS)
+
+NCAA Football 14, from the menus into a match. The game runs plays at 60 pictures a second and replays and close-ups at 30. In a first 3-minute session on the phone it kept both rates: of the 4,800 pictures measured in the match, 26 stayed up too long. On a Mac, matches by day, in rain and in snow, a Road to Glory career, an offline Dynasty and the skills trainer were played. The game is a single executable. About one start in four stayed on a black screen, because the threads of EA's movie player took each other's wake-ups; the app now hands them out in the order the threads arrived, as the console does. Leaving a match no longer crashes on a list of online servers that was never loaded. As in Battle4iOS, the app builds the recorded shaders behind a progress screen at launch, in 3.7 seconds the first time.
 
 ## Ports by other developers
 
