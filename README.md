@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-27-brightgreen)
+![Games](https://img.shields.io/badge/games-28-brightgreen)
 
 </div>
 
@@ -45,6 +45,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MEffect3iOS**](https://github.com/ibuhs/MEffect3iOS) | Mass Effect 3 | 30 FPS, the game's cap, in 43 of 53 windows of the Prologue, mean 29.7 | Direct Metal | Prologue playable; both discs, changed by the app; shaders built before the game starts |
 | [**GTAIViOS**](https://github.com/ibuhs/GTAIViOS) | Grand Theft Auto IV | 30 FPS, the rate the game asks for, in 21 of 22 windows; 29.7 FPS in the other | Direct Metal | Opening playable to the first save; shaders built before the game starts |
 | [**MPayne3iOS**](https://github.com/ibuhs/MPayne3iOS) | Max Payne 3 | 33 FPS, unevenly paced, in the session measured; the app now paces the game at an even 30 FPS, measured on a Mac | Direct Metal | Chapter 1 playable; both discs, changed by the app; shaders built before the game starts |
+| [**BadCompanyiOS**](https://github.com/ibuhs/BadCompanyiOS) | Battlefield: Bad Company | 30 FPS, the game's cap, in 66 of 78 windows of the first mission, mean 29.8 | Direct Metal | First mission playable; the whole campaign's shaders generated from the disc and built before the game starts |
 | [**InjusticeiOS**](https://github.com/ibuhs/InjusticeiOS) | Injustice: Gods Among Us Ultimate Edition | Measured on a Mac only: 60 FPS in most fight windows | Direct Metal | Fights playable on a Mac |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
@@ -150,6 +151,10 @@ Grand Theft Auto IV, from a new game to the first save. On a phone that was alre
 ### [MPayne3iOS](https://github.com/ibuhs/MPayne3iOS)
 
 Max Payne 3, from a new game into Chapter 1. In a 17-minute first session on the phone it ran at 33 FPS, which a 60 Hz display cannot show evenly: the game asks for 30 FPS and then overrides itself, as in Grand Theft Auto IV. The port now holds every picture for two refreshes, and on a Mac that gives an even 30 FPS. Both discs carry the same code, so one build runs either, and the app changes discs itself when the game asks, which has been tested on a Mac from Disc 2 to Disc 1. The game needed nothing else. As in Battle4iOS, every shader recorded so far is built behind a progress screen at launch: 5.1 s on a clean install.
+
+### [BadCompanyiOS](https://github.com/ibuhs/BadCompanyiOS)
+
+Battlefield: Bad Company, from the menus into the first mission. In a 13-minute session on the phone the mission held the game's 30 FPS cap in 66 of 78 windows, and the rest had single pauses of up to 0.6 s while new shaders compiled. The other ports avoid those pauses only for shaders someone has already recorded by playing. Here a tool reads the shader list in each level's files and generates the records for the whole campaign, and in a short second session no draw in the mission waited for a shader. That session ended when the phone ran out of memory, because the first launch kept everything it had built; the driver now saves and frees it first, which has been tested on a Mac. Two waiting loops that each used up to a whole core now sleep.
 
 ### [InjusticeiOS](https://github.com/ibuhs/InjusticeiOS)
 
