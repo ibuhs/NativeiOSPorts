@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-43-brightgreen)
+![Games](https://img.shields.io/badge/games-44-brightgreen)
 
 </div>
 
@@ -62,6 +62,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SleepingDogsiOS**](https://github.com/ibuhs/SleepingDogsiOS) | Sleeping Dogs | 30 FPS, the game's cap, in 95 of 96 windows of a 16-minute session | Direct Metal | Start of the story playable, on to the night market on a Mac; online features not available; shaders built before the game starts |
 | [**MarvelUltimateiOS**](https://github.com/ibuhs/MarvelUltimateiOS) | Marvel: Ultimate Alliance (Gold Edition) | 30 FPS in the first minute of the story; up to 60 FPS in menus and movies | Direct Metal | Start of the story playable; every zone and comic mission loads on a Mac; online features not available; shaders built before the game starts |
 | [**SpecOpsiOS**](https://github.com/ibuhs/SpecOpsiOS) | Spec Ops: The Line | 30 FPS, the game's cap, in the prologue and first chapter (mean 30.0) | Direct Metal | Start of the campaign playable; every campaign map opened on a Mac; online features not available; shaders built before the game starts |
+| [**SpidermanSDiOS**](https://github.com/ibuhs/SpidermanSDiOS) | Spider-Man: Shattered Dimensions | 30 FPS, the game's cap, in 27 of 32 windows of the opening, mean 29.8 | Direct Metal | Opening playable; parts of the first four levels run on a Mac; online features not available; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -234,6 +235,10 @@ Marvel: Ultimate Alliance, the Gold Edition of Raven Software's team brawler, fr
 ### [SpecOpsiOS](https://github.com/ibuhs/SpecOpsiOS)
 
 Spec Ops: The Line, Yager's third-person shooter on Unreal Engine 3, from the menus through the prologue into its first chapter. In a 12-minute first session on a warm phone, play averaged 30.0 FPS, the game's cap, with about 1.2 processor cores in use. On a Mac every campaign map was opened at the checkpoints the developers left in the level scripts, up to the epilogue, and the shaders recorded. The game is a single executable. Its scripts rely on a console's loading times: levels that loaded in under a second left the title screen on its loading circle and the fifth chapter on a black screen, each waiting for something that had been asked for too early. The app now makes those requests again. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 48 seconds the first time.
+
+### [SpidermanSDiOS](https://github.com/ibuhs/SpidermanSDiOS)
+
+Spider-Man: Shattered Dimensions, Beenox's 2010 action game across four Spider-Man universes, from the menus into the opening of a new game. In a 6-minute first session on the phone the opening averaged 29.8 FPS against the game's 30 FPS cap, with under one processor core in use and single pauses of up to 0.9 seconds. On a Mac the first four levels, one from each universe, were run from checkpoint to checkpoint with a test command; the levels after those have not been tried. The game has two executables, one for the engine and one for the game itself, and needed no corrections to the translated code beyond its C runtime's error jumps. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 4.7 seconds the first time.
 
 ## Ports by other developers
 
