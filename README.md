@@ -7,13 +7,17 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-53-brightgreen)
+![Games](https://img.shields.io/badge/games-57-brightgreen)
 
 </div>
 
 This is the index of my static recompilation projects. Each game's PowerPC code is translated to C++ ahead of time with [ReXGlue](https://github.com/rexglue/rexglue-sdk) and compiled for the phone, so no CPU is emulated at run time. Every project has its own repository with the build recipe, app shell, runtime patches and technical notes.
 
 None of the repositories contain game code or assets. Each one needs your own disc image and your own iOS signing.
+
+## All in one app
+
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 56 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
 
 ## Games
 
@@ -69,6 +73,8 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**AmazingSpidermaniOS**](https://github.com/ibuhs/AmazingSpidermaniOS) | The Amazing Spider-Man | Mean 29.6 FPS against the game's 30 FPS cap in 24 minutes of the story | Direct Metal | Start of the story playable; 56 missions from all 13 chapters opened on a Mac; shaders built before the game starts |
 | [**AmazingSpiderman2iOS**](https://github.com/ibuhs/AmazingSpiderman2iOS) | The Amazing Spider-Man 2 | 30 FPS, the game's cap, in 34 of 43 windows of 7 minutes of the story, mean 29.9 | Direct Metal | Start of the story playable; 55 of the story list's 59 entries opened on a Mac; shaders built before the game starts |
 | [**LanterniOS**](https://github.com/ibuhs/LanterniOS) | Green Lantern: Rise of the Manhunters | 30 FPS, the game's cap, in all 22 windows of 3.7 minutes of play | Direct Metal | Start of the story playable; all ten levels run on a Mac; shaders built before the game starts |
+| [**AssassinsCreed2iOS**](https://github.com/ibuhs/AssassinsCreed2iOS) | Assassin's Creed II | 30 FPS at the title after resume in an 81-second test, heat 2 | Direct Metal | Abstergo checkpoint reloaded on Mac |
+| [**AssassinsCreedBrotherhoodiOS**](https://github.com/ibuhs/AssassinsCreedBrotherhoodiOS) | Assassin's Creed Brotherhood | 29.7–30.0 FPS during startup and recap after resume in an 84-second test, heat 2 | Direct Metal | Mass Exodus save reloaded on Mac |
 | [**AssassinCreedRevelationsiOS**](https://github.com/ibuhs/AssassinCreedRevelationsiOS) | Assassin's Creed Revelations | 29.9–30.0 FPS in four minutes on Animus Island, build 2 | Direct Metal | Story Mode opening on Duo, Sequence 1 in Masyaf on Mac. Menu audio can stutter |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
@@ -272,6 +278,14 @@ The Amazing Spider-Man 2, Beenox's 2014 open-city game, from a new game into its
 ### [LanterniOS](https://github.com/ibuhs/LanterniOS)
 
 Green Lantern: Rise of the Manhunters, Double Helix's 2011 action game, from the menus into the opening of a new game. In a first session on the phone, 3.7 minutes of play ran at 30.0 FPS throughout, the game's cap, with about one processor core in use. On a Mac all ten levels were opened with a test command and played briefly by a script, and the shaders recorded. The game's sound library, FMOD, needed most of the work: its requests had to come at an even pace before speech ran at the right speed, and one of its file flags is now updated atomically, after a level restart that never ended. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 6.4 seconds the first time.
+
+### [AssassinsCreed2iOS](https://github.com/ibuhs/AssassinsCreed2iOS)
+
+The GOTY campaign reached Abstergo on macOS, completed the first Animus prompts and reloaded a checkpoint. Build 3 resumed on the Duo after 8.7 seconds in Settings. The next 300 frames at the title averaged 30 FPS during an 81-second session at heat 2.
+
+### [AssassinsCreedBrotherhoodiOS](https://github.com/ibuhs/AssassinsCreedBrotherhoodiOS)
+
+The Mac build reached Mass Exodus, activated Eagle Vision and reloaded the vault checkpoint. On the Duo, the game resumed after ten seconds in Settings and reached the story recap. The first launch prebuilt 475 shaders and 1,694 pipelines in 34.058 seconds. Multiplayer and Uplay use separate executables and are unsupported.
 
 ### [AssassinCreedRevelationsiOS](https://github.com/ibuhs/AssassinCreedRevelationsiOS)
 
