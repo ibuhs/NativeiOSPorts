@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-50-brightgreen)
+![Games](https://img.shields.io/badge/games-53-brightgreen)
 
 </div>
 
@@ -69,6 +69,9 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**AmazingSpidermaniOS**](https://github.com/ibuhs/AmazingSpidermaniOS) | The Amazing Spider-Man | Mean 29.6 FPS against the game's 30 FPS cap in 24 minutes of the story | Direct Metal | Start of the story playable; 56 missions from all 13 chapters opened on a Mac; shaders built before the game starts |
 | [**AmazingSpiderman2iOS**](https://github.com/ibuhs/AmazingSpiderman2iOS) | The Amazing Spider-Man 2 | 30 FPS, the game's cap, in 34 of 43 windows of 7 minutes of the story, mean 29.9 | Direct Metal | Start of the story playable; 55 of the story list's 59 entries opened on a Mac; shaders built before the game starts |
 | [**LanterniOS**](https://github.com/ibuhs/LanterniOS) | Green Lantern: Rise of the Manhunters | 30 FPS, the game's cap, in all 22 windows of 3.7 minutes of play | Direct Metal | Start of the story playable; all ten levels run on a Mac; shaders built before the game starts |
+| [**AssassinCreedRevelationsiOS**](https://github.com/ibuhs/AssassinCreedRevelationsiOS) | Assassin's Creed Revelations | 29.9–30.0 FPS in four minutes on Animus Island, build 2 | Direct Metal | Story Mode opening on Duo, Sequence 1 in Masyaf on Mac. Menu audio can stutter |
+| [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
+| [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -269,6 +272,18 @@ The Amazing Spider-Man 2, Beenox's 2014 open-city game, from a new game into its
 ### [LanterniOS](https://github.com/ibuhs/LanterniOS)
 
 Green Lantern: Rise of the Manhunters, Double Helix's 2011 action game, from the menus into the opening of a new game. In a first session on the phone, 3.7 minutes of play ran at 30.0 FPS throughout, the game's cap, with about one processor core in use. On a Mac all ten levels were opened with a test command and played briefly by a script, and the shaders recorded. The game's sound library, FMOD, needed most of the work: its requests had to come at an even pace before speech ran at the right speed, and one of its file flags is now updated atomically, after a level restart that never ended. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 6.4 seconds the first time.
+
+### [AssassinCreedRevelationsiOS](https://github.com/ibuhs/AssassinCreedRevelationsiOS)
+
+Assassin's Creed Revelations uses the campaign executable. The Mac build reloaded an Animus Island save and reached Sequence 1 in Masyaf. On the Duo the title screen returned to 30 FPS after eight seconds in Settings. Build 2 took 6.81 seconds to prepare 586 recorded pipelines on a clean installation and 87 ms on the next launch. The four-minute island measurement includes standing still and predates the change to strict visibility queries.
+
+### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
+
+Iron Man 2, SEGA's 2010 action game, through the first mission and into the second. In a first session on the phone, ten minutes of play averaged 30.0 FPS, the game's cap, with the GPU 19–89% busy, at most 1.3 processor cores in use and 6 of 18,300 frames over 50 ms. It uses the same sound libraries as Green Lantern, so the fixes for slow speech and stuck sound files came along with it. On a Mac all eleven mission levels were opened with a test command and played for a few minutes each by a script, most as both Iron Man and War Machine, and the shaders recorded. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 7.6 seconds the first time.
+
+### [ironManiOS](https://github.com/ibuhs/ironManiOS)
+
+Iron Man, SEGA's 2008 game of the first film, through the desert mission and beyond. In a first session on the phone, the first 11 minutes averaged 59.6 FPS against the game's 60 FPS cap, with the GPU 36–90% busy on a hot phone. The executable still holds a 30 FPS mode of its own that plays at normal speed, and the settings offer it for a cooler phone. Two fixed lists in the shadow renderer that crashed busy scenes are now guarded, and speech needed the same even request pace as in Spider-Man 3. On a Mac all 13 missions were opened with a test command and the shaders recorded. The recorded shaders are built behind a progress screen at launch, which took 7.5 seconds the first time.
 
 ## Ports by other developers
 
