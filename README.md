@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-49-brightgreen)
+![Games](https://img.shields.io/badge/games-50-brightgreen)
 
 </div>
 
@@ -67,6 +67,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**Spiderman3iOS**](https://github.com/ibuhs/Spiderman3iOS) | Spider-Man 3 | 30 FPS, the game's cap, in 71 of 91 windows of a 15-minute session, mean 29.9 | Direct Metal | Story and open city playable; every story mission starts on a Mac; shaders built before the game starts |
 | [**GTAViOS**](https://github.com/ibuhs/GTAViOS) | Grand Theft Auto V | Mean 29.9 FPS against the game's 30 FPS cap in the first 9.5 minutes of play; mean 28.7 once the phone was hot | Direct Metal | Start of the story and the open world playable; both discs; Online not available; shaders built before the game starts |
 | [**AmazingSpidermaniOS**](https://github.com/ibuhs/AmazingSpidermaniOS) | The Amazing Spider-Man | Mean 29.6 FPS against the game's 30 FPS cap in 24 minutes of the story | Direct Metal | Start of the story playable; 56 missions from all 13 chapters opened on a Mac; shaders built before the game starts |
+| [**AmazingSpiderman2iOS**](https://github.com/ibuhs/AmazingSpiderman2iOS) | The Amazing Spider-Man 2 | 30 FPS, the game's cap, in 34 of 43 windows of 7 minutes of the story, mean 29.9 | Direct Metal | Start of the story playable; 55 of the story list's 59 entries opened on a Mac; shaders built before the game starts |
 | [**LanterniOS**](https://github.com/ibuhs/LanterniOS) | Green Lantern: Rise of the Manhunters | 30 FPS, the game's cap, in all 22 windows of 3.7 minutes of play | Direct Metal | Start of the story playable; all ten levels run on a Mac; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
@@ -260,6 +261,10 @@ Grand Theft Auto V, from a new game into Los Santos. In a 24-minute first sessio
 ### [AmazingSpidermaniOS](https://github.com/ibuhs/AmazingSpidermaniOS)
 
 The Amazing Spider-Man, Beenox's 2012 open-city game that follows the film, from a new game into its story. In a 33-minute first session on a warm phone, 24 minutes of play averaged 29.6 FPS against the game's 30 FPS cap with about 1.1 processor cores in use; the slow moments were single pauses of up to 0.8 seconds for shaders seen for the first time. New Game at first never left its loading screen, because every sound ended one frame short and the narration never reported that it had finished; a frame of silence fixed it. The renderer stops when the app is left, so the game goes on after a return to it. On a Mac 56 missions from all 13 chapters were opened with the game's own mission list and the shaders recorded. The recorded shaders are built behind a progress screen at launch, which took 59 seconds the first time.
+
+### [AmazingSpiderman2iOS](https://github.com/ibuhs/AmazingSpiderman2iOS)
+
+The Amazing Spider-Man 2, Beenox's 2014 open-city game, from a new game into its second mission. In an 8-minute session on the phone, 7 minutes of play averaged 29.9 FPS against the game's 30 FPS cap, with the GPU 29–87% busy, about 1.3 processor cores in use and no frame over 0.25 seconds. It runs on the same engine as the first game, so the fix for sounds that end one frame short came along with it. On a Mac 55 of the 59 entries in the game's story list were opened with a test command and the shaders recorded. The recorded shaders are built behind a progress screen at launch, which took 76 seconds the first time and 0.9 seconds after that.
 
 ### [LanterniOS](https://github.com/ibuhs/LanterniOS)
 
