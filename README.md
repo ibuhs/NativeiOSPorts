@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-45-brightgreen)
+![Games](https://img.shields.io/badge/games-49-brightgreen)
 
 </div>
 
@@ -64,6 +64,10 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SpecOpsiOS**](https://github.com/ibuhs/SpecOpsiOS) | Spec Ops: The Line | 30 FPS, the game's cap, in the prologue and first chapter (mean 30.0) | Direct Metal | Start of the campaign playable; every campaign map opened on a Mac; online features not available; shaders built before the game starts |
 | [**SpidermanSDiOS**](https://github.com/ibuhs/SpidermanSDiOS) | Spider-Man: Shattered Dimensions | 30 FPS, the game's cap, in 27 of 32 windows of the opening, mean 29.8 | Direct Metal | Opening playable; parts of the first four levels run on a Mac; online features not available; shaders built before the game starts |
 | [**WolverineiOS**](https://github.com/ibuhs/WolverineiOS) | X-Men Origins: Wolverine – Uncaged Edition | 30 FPS, the game's cap, in 30 of 35 windows of the opening, mean 29.8 | Direct Metal | Start of the story playable; every checkpoint loads on a Mac; shaders built before the game starts |
+| [**Spiderman3iOS**](https://github.com/ibuhs/Spiderman3iOS) | Spider-Man 3 | 30 FPS, the game's cap, in 71 of 91 windows of a 15-minute session, mean 29.9 | Direct Metal | Story and open city playable; every story mission starts on a Mac; shaders built before the game starts |
+| [**GTAViOS**](https://github.com/ibuhs/GTAViOS) | Grand Theft Auto V | Mean 29.9 FPS against the game's 30 FPS cap in the first 9.5 minutes of play; mean 28.7 once the phone was hot | Direct Metal | Start of the story and the open world playable; both discs; Online not available; shaders built before the game starts |
+| [**AmazingSpidermaniOS**](https://github.com/ibuhs/AmazingSpidermaniOS) | The Amazing Spider-Man | Mean 29.6 FPS against the game's 30 FPS cap in 24 minutes of the story | Direct Metal | Start of the story playable; 56 missions from all 13 chapters opened on a Mac; shaders built before the game starts |
+| [**LanterniOS**](https://github.com/ibuhs/LanterniOS) | Green Lantern: Rise of the Manhunters | 30 FPS, the game's cap, in all 22 windows of 3.7 minutes of play | Direct Metal | Start of the story playable; all ten levels run on a Mac; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -244,6 +248,22 @@ Spider-Man: Shattered Dimensions, Beenox's 2010 action game across four Spider-M
 ### [WolverineiOS](https://github.com/ibuhs/WolverineiOS)
 
 X-Men Origins: Wolverine – Uncaged Edition, Raven Software's action game on Unreal Engine 3, from the menus into the opening of the story. On the phone the first six minutes of a new game averaged 29.8 FPS against the game's 30 FPS cap, with about 1.1 processor cores in use. On a Mac all 170 checkpoints in the game's own list were loaded with a test command, up to the last boss, and the shaders recorded. The app also stops all GPU work when it leaves the foreground: without that, iOS drops the work and the game stands still after returning to it. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 21 seconds the first time and 0.2–0.3 seconds after that.
+
+### [Spiderman3iOS](https://github.com/ibuhs/Spiderman3iOS)
+
+Spider-Man 3, Treyarch's open-city game of the 2007 film. In a 15-minute first session on the phone it averaged 29.9 FPS against the game's 30 FPS cap, with the GPU at most 42% busy and 0.6–1.5 processor cores in use. Its sound library missed the play position when the audio device took several blocks at once, which slowed all sound down and left the tutorial waiting for its narrator; spacing out the requests fixed it. On a Mac every story mission up to the last fight was started with a test command and the shaders recorded. The recorded shaders are built behind a progress screen at launch, which took 34 seconds the first time and 0.6–1.5 seconds after that.
+
+### [GTAViOS](https://github.com/ibuhs/GTAViOS)
+
+Grand Theft Auto V, from a new game into Los Santos. In a 24-minute first session on the phone, play averaged 29.9 FPS against the game's 30 FPS cap, and 28.7 once the phone was hot. On a Mac the prologue and Franklin's first mission were played and 30 places around the map visited. The Install disc's 8.3 GB of packages are used where they are, without unpacking. Two faults in the game's sound are corrected: streams that ended one frame short and stopped the story at its second cutscene, and sounds that jumped to full volume through walls. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 14 seconds the first time and 0.4 seconds after that.
+
+### [AmazingSpidermaniOS](https://github.com/ibuhs/AmazingSpidermaniOS)
+
+The Amazing Spider-Man, Beenox's 2012 open-city game that follows the film, from a new game into its story. In a 33-minute first session on a warm phone, 24 minutes of play averaged 29.6 FPS against the game's 30 FPS cap with about 1.1 processor cores in use; the slow moments were single pauses of up to 0.8 seconds for shaders seen for the first time. New Game at first never left its loading screen, because every sound ended one frame short and the narration never reported that it had finished; a frame of silence fixed it. The renderer stops when the app is left, so the game goes on after a return to it. On a Mac 56 missions from all 13 chapters were opened with the game's own mission list and the shaders recorded. The recorded shaders are built behind a progress screen at launch, which took 59 seconds the first time.
+
+### [LanterniOS](https://github.com/ibuhs/LanterniOS)
+
+Green Lantern: Rise of the Manhunters, Double Helix's 2011 action game, from the menus into the opening of a new game. In a first session on the phone, 3.7 minutes of play ran at 30.0 FPS throughout, the game's cap, with about one processor core in use. On a Mac all ten levels were opened with a test command and played briefly by a script, and the shaders recorded. The game's sound library, FMOD, needed most of the work: its requests had to come at an even pace before speech ran at the right speed, and one of its file flags is now updated atomically, after a level restart that never ended. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 6.4 seconds the first time.
 
 ## Ports by other developers
 
