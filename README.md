@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-44-brightgreen)
+![Games](https://img.shields.io/badge/games-45-brightgreen)
 
 </div>
 
@@ -63,6 +63,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MarvelUltimateiOS**](https://github.com/ibuhs/MarvelUltimateiOS) | Marvel: Ultimate Alliance (Gold Edition) | 30 FPS in the first minute of the story; up to 60 FPS in menus and movies | Direct Metal | Start of the story playable; every zone and comic mission loads on a Mac; online features not available; shaders built before the game starts |
 | [**SpecOpsiOS**](https://github.com/ibuhs/SpecOpsiOS) | Spec Ops: The Line | 30 FPS, the game's cap, in the prologue and first chapter (mean 30.0) | Direct Metal | Start of the campaign playable; every campaign map opened on a Mac; online features not available; shaders built before the game starts |
 | [**SpidermanSDiOS**](https://github.com/ibuhs/SpidermanSDiOS) | Spider-Man: Shattered Dimensions | 30 FPS, the game's cap, in 27 of 32 windows of the opening, mean 29.8 | Direct Metal | Opening playable; parts of the first four levels run on a Mac; online features not available; shaders built before the game starts |
+| [**WolverineiOS**](https://github.com/ibuhs/WolverineiOS) | X-Men Origins: Wolverine – Uncaged Edition | 30 FPS, the game's cap, in 30 of 35 windows of the opening, mean 29.8 | Direct Metal | Start of the story playable; every checkpoint loads on a Mac; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -239,6 +240,10 @@ Spec Ops: The Line, Yager's third-person shooter on Unreal Engine 3, from the me
 ### [SpidermanSDiOS](https://github.com/ibuhs/SpidermanSDiOS)
 
 Spider-Man: Shattered Dimensions, Beenox's 2010 action game across four Spider-Man universes, from the menus into the opening of a new game. In a 6-minute first session on the phone the opening averaged 29.8 FPS against the game's 30 FPS cap, with under one processor core in use and single pauses of up to 0.9 seconds. On a Mac the first four levels, one from each universe, were run from checkpoint to checkpoint with a test command; the levels after those have not been tried. The game has two executables, one for the engine and one for the game itself, and needed no corrections to the translated code beyond its C runtime's error jumps. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 4.7 seconds the first time.
+
+### [WolverineiOS](https://github.com/ibuhs/WolverineiOS)
+
+X-Men Origins: Wolverine – Uncaged Edition, Raven Software's action game on Unreal Engine 3, from the menus into the opening of the story. On the phone the first six minutes of a new game averaged 29.8 FPS against the game's 30 FPS cap, with about 1.1 processor cores in use. On a Mac all 170 checkpoints in the game's own list were loaded with a test command, up to the last boss, and the shaders recorded. The app also stops all GPU work when it leaves the foreground: without that, iOS drops the work and the game stands still after returning to it. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 21 seconds the first time and 0.2–0.3 seconds after that.
 
 ## Ports by other developers
 
