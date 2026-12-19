@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-59-brightgreen)
+![Games](https://img.shields.io/badge/games-60-brightgreen)
 
 </div>
 
@@ -78,6 +78,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**AssassinCreedRevelationsiOS**](https://github.com/ibuhs/AssassinCreedRevelationsiOS) | Assassin's Creed Revelations | 29.9–30.0 FPS in four minutes on Animus Island, build 2 | Direct Metal | Story Mode opening on Duo, Sequence 1 in Masyaf on Mac. Menu audio can stutter |
 | [**AssassinsCreed3iOS**](https://github.com/ibuhs/AssassinsCreed3iOS) | Assassin's Creed III | 59.9–60.1 FPS in 90 of 96 windows in the opening jungle on a Mac | Direct Metal | Opening of the campaign on a Mac; Disc 1 only; multiplayer not available; shaders built before the game starts |
 | [**CaptainAmericaiOS**](https://github.com/ibuhs/CaptainAmericaiOS) | Captain America: Super Soldier | 59.8–60.1 FPS in 86 of 91 windows of 7.7 minutes on the phone, from the title into the prologue | Direct Metal | Prologue on the phone and on a Mac; shaders built before the game starts |
+| [**CODAdvancedWarfareiOS**](https://github.com/ibuhs/CODAdvancedWarfareiOS) | Call of Duty: Advanced Warfare | 537 of 724 windows at 59.9 FPS or more over all 15 later campaign maps on a Mac | Direct Metal | Every campaign map opened and played for a few minutes on a Mac; install disc's packages installed by the app; Multiplayer and Exo Survival not available; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
@@ -300,6 +301,10 @@ Assassin's Creed III's single-player campaign, from the menus through the openin
 ### [CaptainAmericaiOS](https://github.com/ibuhs/CaptainAmericaiOS)
 
 Captain America: Super Soldier, SEGA's 2011 game of the first film, from the title through the opening scene into the prologue's trenches on a Mac, with fights, a restart from a checkpoint and a save loaded after a restart. In 26 minutes there, 295 of 302 windows held 59.9–60.1 FPS. The game's Direct3D library polled the GPU without rest and kept a whole core busy; a short sleep in that wait brought the render thread down to a fifth of a core. On the Duo, in Xenith, 7.7 minutes from the title into the prologue held 59.8–60.1 FPS in 86 of 91 windows, with the longest frame at 163 ms; the 314 recorded pipelines were built in 2.1 seconds before the title.
+
+### [CODAdvancedWarfareiOS](https://github.com/ibuhs/CODAdvancedWarfareiOS)
+
+Call of Duty: Advanced Warfare's campaign, from the title through the drop pod into the first mission in Seoul on a Mac, with a failed prompt, checkpoint and mission restarts and Resume Game after a restart. The retail executable kept the engine's command system, so a test command opened the 15 other campaign maps one after another and a script played each for three minutes: 537 of 724 windows held 59.9 FPS or more, the GPU at most 32% busy. The app installs the install disc's two packages, with the texture packs and loading movies, at the first launch. Multiplayer and Exo Survival are a separate executable and close the game. As in Battle4iOS, the 6,548 recorded pipelines are built behind a progress screen at launch.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
