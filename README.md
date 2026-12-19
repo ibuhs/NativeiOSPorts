@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-57-brightgreen)
+![Games](https://img.shields.io/badge/games-58-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 56 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 57 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
 
 ## Games
 
@@ -76,6 +76,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**AssassinsCreed2iOS**](https://github.com/ibuhs/AssassinsCreed2iOS) | Assassin's Creed II | 30 FPS at the title after resume in an 81-second test, heat 2 | Direct Metal | Abstergo checkpoint reloaded on Mac |
 | [**AssassinsCreedBrotherhoodiOS**](https://github.com/ibuhs/AssassinsCreedBrotherhoodiOS) | Assassin's Creed Brotherhood | 29.7–30.0 FPS during startup and recap after resume in an 84-second test, heat 2 | Direct Metal | Mass Exodus save reloaded on Mac |
 | [**AssassinCreedRevelationsiOS**](https://github.com/ibuhs/AssassinCreedRevelationsiOS) | Assassin's Creed Revelations | 29.9–30.0 FPS in four minutes on Animus Island, build 2 | Direct Metal | Story Mode opening on Duo, Sequence 1 in Masyaf on Mac. Menu audio can stutter |
+| [**AssassinsCreed3iOS**](https://github.com/ibuhs/AssassinsCreed3iOS) | Assassin's Creed III | 59.9–60.1 FPS in 90 of 96 windows in the opening jungle on a Mac | Direct Metal | Opening of the campaign on a Mac; Disc 1 only; multiplayer not available; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
@@ -290,6 +291,10 @@ The Mac build reached Mass Exodus, activated Eagle Vision and reloaded the vault
 ### [AssassinCreedRevelationsiOS](https://github.com/ibuhs/AssassinCreedRevelationsiOS)
 
 Assassin's Creed Revelations uses the campaign executable. The Mac build reloaded an Animus Island save and reached Sequence 1 in Masyaf. On the Duo the title screen returned to 30 FPS after eight seconds in Settings. Build 2 took 6.81 seconds to prepare 586 recorded pipelines on a clean installation and 87 ms on the next launch. The four-minute island measurement includes standing still and predates the change to strict visibility queries.
+
+### [AssassinsCreed3iOS](https://github.com/ibuhs/AssassinsCreed3iOS)
+
+Assassin's Creed III's single-player campaign, from the menus through the opening movies into the jungle outside the temple, on a Mac. The disc's `default.xex` is only a launcher, so the app starts the campaign executable directly; multiplayer is a separate executable with its data on Disc 2 and is not available. Like the earlier Assassin's Creed games, it needed strict visibility queries: with the fast ones the iPhone uses by default, whole frames lost the rock and ground. In eight minutes there, 90 of 96 windows held 59.9–60.1 FPS. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
