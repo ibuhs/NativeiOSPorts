@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-84-brightgreen)
+![Games](https://img.shields.io/badge/games-85-brightgreen)
 
 </div>
 
@@ -101,6 +101,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SaintsRow4iOS**](https://github.com/ibuhs/SaintsRow4iOS) | Saints Row IV | 30 FPS held by the port (or the game's own uncapped setting, chosen in Settings): mean 30.0 over the last 3.5 minutes of a 6-minute first session, 28.1 before that | Direct Metal | One phone session without a crash; on a Mac every story mission was opened and played for a minute or two by a script, a save loaded after a relaunch, title update and eight add-ons from the second disc |
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
 | [**HaloReachiOS**](https://github.com/ibuhs/HaloReachiOS) | Halo: Reach | Mean 28.4 FPS after the menus in a 3.5-minute first session on a hot phone; the campaign's rate is 30 | Direct Metal | Unfinished: the first mission on the phone; on a Mac a new game, saves, Firefight and a custom game; the picture breaks up in three later missions; no online play |
+| [**Halo4iOS**](https://github.com/ibuhs/Halo4iOS) | Halo 4 | About 30 FPS, the campaign's rate, on a Mac; not played on an iPhone | Direct Metal | Unfinished: all 77 start points of the campaign opened and played by script on a Mac; opening Infinity sometimes crashes; no online play |
 | [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 15 of 19 windows of a first session on a warm phone (mean 29.8, lowest 28.7) | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
 | [**LegoHarryPotter14iOS**](https://github.com/ibuhs/LegoHarryPotter14iOS) | LEGO Harry Potter: Years 1-4 | 60 FPS, the game's cap, in 105 of 119 windows of a 10-minute first session on a warm phone (mean 59.7, lowest 54.0) | Direct Metal | One phone session without a crash; on a Mac a new game and its first levels, and 184 levels, hubs and cutscene sets from all four school years opened by script; shaders built before the game starts |
 | [**LegoHarryPotter57iOS**](https://github.com/ibuhs/LegoHarryPotter57iOS) | LEGO Harry Potter: Years 5-7 | 30 FPS, the game's cap, in 92 of 105 windows of a 17-minute first session on a warm phone (mean 29.9, lowest 28.5) | Direct Metal | One phone session without a crash, with flicker in the flight over London; on a Mac a new game and its first playable level, and 102 levels, hubs and cutscene sets from all four parts of the story opened and played by script; shaders built before the game starts |
@@ -416,6 +417,10 @@ Metal Gear Solid V: The Phantom Pain, Kojima Productions' 2015 open-world stealt
 ### [HaloReachiOS](https://github.com/ibuhs/HaloReachiOS)
 
 Halo: Reach, Bungie's 2010 shooter. A first launch of 3.5 minutes on an iPhone Duo went through the menus into the first mission without a crash, at a mean of 28.4 FPS with pauses of up to 2.7 seconds while new shaders were built. On a Mac a new game, checkpoints, Resume after a relaunch, Firefight and a custom game of Slayer were played. Work on it has stopped. In three later missions large parts of the picture turned into a pattern of wrong colors on the Mac, and the cause is not known.
+
+### [Halo4iOS](https://github.com/ibuhs/Halo4iOS)
+
+Halo 4, 343 Industries' 2012 shooter, on a Mac. A test command opened all 77 start points of the campaign, and a script played each for about 20 seconds at about 30 FPS. Two faults only showed while new shaders held up the renderer: the game stopped waiting for a frame after one second and locked up the GPU, and a list of replaced scenery ran full. Both are fixed. With the second disc's packages the Infinity menu opens and a custom game starts, but its opening film sometimes crashes the game, cause not found. Work on it has stopped, and it has not been played on an iPhone.
 
 ### [NarutoStormRevolutioniOS](https://github.com/ibuhs/NarutoStormRevolutioniOS)
 
