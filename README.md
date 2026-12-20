@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-77-brightgreen)
+![Games](https://img.shields.io/badge/games-78-brightgreen)
 
 </div>
 
@@ -98,6 +98,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 | [**SaintsRow3iOS**](https://github.com/ibuhs/SaintsRow3iOS) | Saints Row: The Third | On a Mac, mean 29.7 FPS over 40 minutes at the 30 FPS setting, loading screens included (or up to 60, chosen in Settings), with the GPU at most 44% busy | Direct Metal | Installed on the phone, not yet opened there; played on a Mac by script: 22 missions at their start and later checkpoints, the city by day and night, a save loaded after a relaunch, title update and add-ons from the second disc |
+| [**SaintsRow4iOS**](https://github.com/ibuhs/SaintsRow4iOS) | Saints Row IV | On a Mac, 30 FPS held in play (or the game's own uncapped setting, chosen in Settings), with the GPU 13–16% busy | Direct Metal | Installed on the phone, not yet opened there; on a Mac every story mission was opened and played for a minute or two by a script, a save loaded after a relaunch, title update and eight add-ons from the second disc |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -390,6 +391,10 @@ Terminator Salvation, GRIN's 2009 third-person shooter of the film, on its Diese
 ### [SaintsRow3iOS](https://github.com/ibuhs/SaintsRow3iOS)
 
 Saints Row: The Third, Volition's 2011 open-world game, from The Full Package. It has been played on a Mac only so far. The second disc's title update is applied to the executable before translation and mounted again at launch, and the four add-on packages are read where they are. A script opened 22 missions through the game's own Lua functions, most at their later checkpoints too, and moved through the city by day and night. The game has no frame limit of its own, so the port holds it at 30 FPS, or at 60 if the player chooses. Two threads that spun while they waited, one for the network and one for the sound mixer, now sleep.
+
+### [SaintsRow4iOS](https://github.com/ibuhs/SaintsRow4iOS)
+
+Saints Row IV, Volition's 2013 open-world game, from the Game of the Century Edition. It has been played on a Mac only so far. The second disc's title update is applied to the executable before translation and mounted again at launch, and the eight add-on packages are read where they are. A script opened every story mission through the game's own Lua functions and played each for a minute or two. The game leaves play uncapped and ran unevenly at 30 to 49 FPS; the port turns its own V-Sync on for an even 30 FPS at about half the GPU work. A network thread that took a whole core without a connection now sleeps.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
