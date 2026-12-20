@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-74-brightgreen)
+![Games](https://img.shields.io/badge/games-75-brightgreen)
 
 </div>
 
@@ -93,6 +93,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**Payday2iOS**](https://github.com/ibuhs/Payday2iOS) | PAYDAY 2 | On a Mac, 60 FPS, the cap the player chooses in Settings (or 30), with the GPU 11–15% busy | Direct Metal | Installed on the phone, not yet opened there; played on a Mac by script: every heist on the disc, each visited for about 70 seconds without a crash, and progress loaded after a relaunch; Crime.net Offline only; shaders built before the game starts |
 | [**PiratesAtWorldsEndiOS**](https://github.com/ibuhs/PiratesAtWorldsEndiOS) | Pirates of the Caribbean: At World's End | On a Mac, 29.7 FPS or more in 17 of 22 windows of play, at the game's 30 FPS cap, with the GPU 5–11% busy | Direct Metal | Installed on the phone, not yet opened there; 34 worlds opened and played by script on a Mac; shaders built before the game starts |
 | [**EvilWithiniOS**](https://github.com/ibuhs/EvilWithiniOS) | The Evil Within | On a Mac, reaches 30 FPS, the game's cap, with the GPU at most 14% busy | Direct Metal | Installed on the phone, not yet played there; title, menus, the opening, a continued save and 13 chapters opened and moved through by a script on a Mac, with one crash a few seconds after the title, its likely cause fixed; shaders built before the game starts |
+| [**PrinceCaspianiOS**](https://github.com/ibuhs/PrinceCaspianiOS) | The Chronicles of Narnia: Prince Caspian | On a busy Mac, up to 30 FPS, the game's cap, with the GPU at most 42% busy | Direct Metal | Installed on the phone, not yet opened there; all 42 missions opened and played by script on a Mac without a crash, and a save loaded after a relaunch; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
@@ -375,6 +376,10 @@ Pirates of the Caribbean: At World's End, Eurocom's 2007 game of the second and 
 ### [EvilWithiniOS](https://github.com/ibuhs/EvilWithiniOS)
 
 The Evil Within, Tango Gameworks' 2014 survival horror game on id Tech 5. It has been played on a Mac only so far: the title, the menus, the opening and a save continued after a relaunch, and 13 chapters opened through the engine's own commands and moved through by a script. The engine's virtual texture code uses two byte-reversing instructions that ReXGlue does not translate, so the port writes them out; the game is told that it is installed, which saves a 4.8 GB copy at the first start; and the queue that hands work to the engine's threads got the memory barriers that Apple's processors need and the console's did not.
+
+### [PrinceCaspianiOS](https://github.com/ibuhs/PrinceCaspianiOS)
+
+The Chronicles of Narnia: Prince Caspian, Traveller's Tales' 2008 action game of the film. It has been played on a Mac only so far: the title, a new game, its save loaded after a relaunch, and all 42 missions opened from the level hall and played by a script without a crash, which recorded 1,781 pipelines for the startup build. Some launches stayed on a black screen, because a loading thread could start before the game had stored the number it needs; the threads now wait for it. The windows of the level hall flash green for a single frame now and then, with the cause not found.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
