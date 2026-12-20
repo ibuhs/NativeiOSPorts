@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-73-brightgreen)
+![Games](https://img.shields.io/badge/games-74-brightgreen)
 
 </div>
 
@@ -91,6 +91,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**LastRemnantiOS**](https://github.com/ibuhs/LastRemnantiOS) | The Last Remnant | 30 FPS, the game's cap, in 16 of 19 windows of the title and the opening film, the others at 29.0–29.9 | Direct Metal | A 4-minute session up to the first battle on the phone; over 100 places, monster fights and a story battle on a Mac, with one battle crash not diagnosed; both discs, changed by the app; shaders built before the game starts |
 | [**IncredibleHulkiOS**](https://github.com/ibuhs/IncredibleHulkiOS) | The Incredible Hulk | On a Mac, 30 FPS, the game's cap: mean 29.5 over 842 windows with three copies of the game running | Direct Metal | Installed on the phone, not yet played there; the first mission, open-world Manhattan and all 80 missions opened and played for about a minute each on a Mac, with one crash there not diagnosed; shaders built before the game starts |
 | [**Payday2iOS**](https://github.com/ibuhs/Payday2iOS) | PAYDAY 2 | On a Mac, 60 FPS, the cap the player chooses in Settings (or 30), with the GPU 11–15% busy | Direct Metal | Installed on the phone, not yet opened there; played on a Mac by script: every heist on the disc, each visited for about 70 seconds without a crash, and progress loaded after a relaunch; Crime.net Offline only; shaders built before the game starts |
+| [**PiratesAtWorldsEndiOS**](https://github.com/ibuhs/PiratesAtWorldsEndiOS) | Pirates of the Caribbean: At World's End | On a Mac, 29.7 FPS or more in 17 of 22 windows of play, at the game's 30 FPS cap, with the GPU 5–11% busy | Direct Metal | Installed on the phone, not yet opened there; 34 worlds opened and played by script on a Mac; shaders built before the game starts |
 | [**EvilWithiniOS**](https://github.com/ibuhs/EvilWithiniOS) | The Evil Within | On a Mac, reaches 30 FPS, the game's cap, with the GPU at most 14% busy | Direct Metal | Installed on the phone, not yet played there; title, menus, the opening, a continued save and 13 chapters opened and moved through by a script on a Mac, with one crash a few seconds after the title, its likely cause fixed; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
@@ -366,6 +367,10 @@ The Incredible Hulk, Edge of Reality's open-city game of the 2008 film. It has b
 ### [Payday2iOS](https://github.com/ibuhs/Payday2iOS)
 
 PAYDAY 2, Overkill's 2013 heist shooter, on its Diesel engine. It has been played on a Mac only so far. On an Apple Silicon Mac heists ran at 60 FPS with the GPU 11–15% busy; the game itself asks for up to 130, so the port caps it at 60 or 30, as the player chooses. A script opened every heist on the disc, the escapes and the safe house included, and walked through each for about 70 seconds with the police called, 27 visits without a crash. The game's Lua scripts report errors with C++ exceptions, which the runtime does not support, so the port runs those calls itself. Online play needs Xbox LIVE; Crime.net Offline plays the same heists with the computer-controlled crew.
+
+### [PiratesAtWorldsEndiOS](https://github.com/ibuhs/PiratesAtWorldsEndiOS)
+
+Pirates of the Caribbean: At World's End, Eurocom's 2007 game of the second and third films, from a new game into the opening in the prison on a Mac, with the save loaded after a restart. A test command in the Mac build opened 34 worlds, sword fights on the ships included, each played by a scripted gamepad without a crash, which also recorded 1,358 pipelines for the startup build. With a saved profile the game crashed in 12 of 18 starts, because it was handed more profile data than it had made room for; one hook gives it a larger buffer. Two more let its Direct3D library sleep while it waits for the GPU and remove a green line at the edge of every film.
 
 ### [EvilWithiniOS](https://github.com/ibuhs/EvilWithiniOS)
 
