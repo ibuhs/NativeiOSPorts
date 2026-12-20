@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-67-brightgreen)
+![Games](https://img.shields.io/badge/games-68-brightgreen)
 
 </div>
 
@@ -86,6 +86,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**BattleForMiddleEarth2iOS**](https://github.com/ibuhs/BattleForMiddleEarth2iOS) | The Lord of the Rings: The Battle for Middle-earth II | 30 FPS, the game's cap, at the start of the first mission, in a first launch of under two minutes | Direct Metal | Start of the campaign on the phone; all 16 missions and 17 skirmish maps opened on a Mac; shaders built before the game starts |
 | [**WatchDogsiOS**](https://github.com/ibuhs/WatchDogsiOS) | Watch Dogs | 30 FPS, the game's cap, in 45 of 48 windows of the last eight minutes of a 14-minute first launch, mean 29.96 | Direct Metal | The first 14 minutes of the story on the phone; most missions of Acts 1 and 2 opened and played for short stretches on a Mac; built-in cheats; shaders built before the game starts |
 | [**WarInTheNorthiOS**](https://github.com/ibuhs/WarInTheNorthiOS) | The Lord of the Rings: War in the North | 30 FPS, the game's cap, between shader builds; 15.7–27.5 FPS while many new shaders are built | Direct Metal | Start of the story in Bree on the phone; all 26 story levels opened on a Mac; shaders built before the game starts |
+| [**LastRemnantiOS**](https://github.com/ibuhs/LastRemnantiOS) | The Last Remnant | 30 FPS, the game's cap, in 16 of 19 windows of the title and the opening film, the others at 29.0–29.9 | Direct Metal | A 4-minute session up to the first battle on the phone; over 100 places, monster fights and a story battle on a Mac, with one battle crash not diagnosed; both discs, changed by the app; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
@@ -340,6 +341,10 @@ Watch Dogs, Ubisoft's 2014 open-world game. In a first launch of 14 minutes on a
 ### [WarInTheNorthiOS](https://github.com/ibuhs/WarInTheNorthiOS)
 
 The Lord of the Rings: War in the North, Snowblind's 2011 action role-playing game, at the start of its story on the phone. In two sessions there, the menus ran at 60 FPS and play held the game's 30 FPS cap with about 0.6 processor cores busy, except where shaders were missing from the recorded store: those stretches fell to 15.7–27.5 FPS with pauses of up to 2.5 seconds. On a Mac a test command opened all 26 story levels and put the player on their waypoints, and the store grew to cover everything both sessions had asked for; that store has not been played on the phone. The fixes: two memory heaps that ran out while a level loaded, conversations whose spoken lines never played, a crash while starting, and waits that held processor cores.
+
+### [LastRemnantiOS](https://github.com/ibuhs/LastRemnantiOS)
+
+The Last Remnant, Square Enix's 2008 role-playing game on Unreal Engine 3. One session of about 4 minutes on the phone showed the title and the opening film at the game's 30 FPS cap and reached the first battle. On a Mac the opening was played to free play and a save, and over 100 places, monster fights and a story battle were opened with the developers' own commands; one fight there ended in a crash that is not diagnosed. The app keeps both disc images and changes between them by itself. The fixes: light missing from whole triangles of faces, saves that always failed, the disc change, and missing memory barriers where the rendering thread takes its commands.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
