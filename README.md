@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-65-brightgreen)
+![Games](https://img.shields.io/badge/games-66-brightgreen)
 
 </div>
 
@@ -84,6 +84,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SplinterCellBlacklistiOS**](https://github.com/ibuhs/SplinterCellBlacklistiOS) | Splinter Cell: Blacklist | 30 FPS, the game's cap, in 13 of 19 gameplay windows of a 7-minute first launch, mean 29.3 | Direct Metal | Opening mission on the phone, with both discs; every campaign mission opened and played for short stretches on a Mac; shaders built before the game starts |
 | [**LOTRConquestiOS**](https://github.com/ibuhs/LOTRConquestiOS) | The Lord of the Rings: Conquest | 30 FPS, the game's cap, in 7 of 9 windows of a 2-minute first launch, the others at 29.6 and 29.8 | Direct Metal | A short session on the phone; every campaign mission and Instant Action map opened and played for about two minutes on a Mac; shaders built before the game starts |
 | [**BattleForMiddleEarth2iOS**](https://github.com/ibuhs/BattleForMiddleEarth2iOS) | The Lord of the Rings: The Battle for Middle-earth II | 30 FPS, the game's cap, at the start of the first mission, in a first launch of under two minutes | Direct Metal | Start of the campaign on the phone; all 16 missions and 17 skirmish maps opened on a Mac; shaders built before the game starts |
+| [**WatchDogsiOS**](https://github.com/ibuhs/WatchDogsiOS) | Watch Dogs | 30 FPS, the game's cap, in 45 of 48 windows of the last eight minutes of a 14-minute first launch, mean 29.96 | Direct Metal | The first 14 minutes of the story on the phone; most missions of Acts 1 and 2 opened and played for short stretches on a Mac; built-in cheats; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
@@ -330,6 +331,10 @@ The Lord of the Rings: Conquest, Pandemic Studios' 2009 battle game. In a first 
 ### [BattleForMiddleEarth2iOS](https://github.com/ibuhs/BattleForMiddleEarth2iOS)
 
 The Lord of the Rings: The Battle for Middle-earth II, EA's 2006 strategy game. In a first launch of under two minutes on a cool phone, the menus and the start of the Rivendell mission ran at the game's 30 FPS cap with the GPU at most 21% busy. The engine still accepts the developers' start map, so a Mac test command opened all 16 campaign missions and 17 skirmish maps, and recorded 626 pipelines for the startup build, which took 3.3 seconds on the phone. The fixes: a sound mixer that waited for ever for a missing piece of sound, a late buffer mark that stopped the sound and then crashed skirmishes, and a frame limiter that kept a processor core busy.
+
+### [WatchDogsiOS](https://github.com/ibuhs/WatchDogsiOS)
+
+Watch Dogs, Ubisoft's 2014 open-world game. In a first launch of 14 minutes on a hot phone, the last eight minutes of play averaged 29.96 FPS against the game's 30 FPS cap, with the GPU 43–81% busy and a longest frame of 148 ms. A console copies 7 GB from the install disc before playing; the app reads that disc where it is. A Cheats panel over the running game switches invincibility, unlimited ammunition, Focus and battery, an indestructible car and the police, partly with the developers' own flags that the retail program still reads. On a Mac, most missions of the first two acts were opened and played for short stretches, and 6,472 recorded pipelines were bundled; building them took 77.6 seconds on the phone the first time. The fixes: memory requests at exact addresses that the runtime rounded up by a page, a wait on the GPU without a pause, and a race when threads are named.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
