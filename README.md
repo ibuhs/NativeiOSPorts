@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-78-brightgreen)
+![Games](https://img.shields.io/badge/games-79-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 71 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 72 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
 
 ## Games
 
@@ -99,6 +99,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 | [**SaintsRow3iOS**](https://github.com/ibuhs/SaintsRow3iOS) | Saints Row: The Third | 29.7–30.1 FPS once loaded, at the 30 FPS setting (or up to 60, chosen in Settings); one 2.5-minute session, heat level 2, GPU up to 89% busy | Direct Metal | One short first session on the phone, without a crash; played on a Mac by script: 32 missions, most at their later checkpoints too, the city by day and night, a save loaded after a relaunch, title update and add-ons from the second disc |
 | [**SaintsRow4iOS**](https://github.com/ibuhs/SaintsRow4iOS) | Saints Row IV | 30 FPS held by the port (or the game's own uncapped setting, chosen in Settings): mean 30.0 over the last 3.5 minutes of a 6-minute first session, 28.1 before that | Direct Metal | One phone session without a crash; on a Mac every story mission was opened and played for a minute or two by a script, a save loaded after a relaunch, title update and eight add-ons from the second disc |
+| [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 503 of 592 windows of 100 minutes of fights on a Mac | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -403,6 +404,10 @@ Iron Man 2, SEGA's 2010 action game, through the first mission and into the seco
 ### [ironManiOS](https://github.com/ibuhs/ironManiOS)
 
 Iron Man, SEGA's 2008 game of the first film, through the desert mission and beyond. In a first session on the phone, the first 11 minutes averaged 59.6 FPS against the game's 60 FPS cap, with the GPU 36–90% busy on a hot phone. The executable still holds a 30 FPS mode of its own that plays at normal speed, and the settings offer it for a cooler phone. Two fixed lists in the shadow renderer that crashed busy scenes are now guarded, and speech needed the same even request pace as in Spider-Man 3. On a Mac all 13 missions were opened with a test command and the shaders recorded. The recorded shaders are built behind a progress screen at launch, which took 7.5 seconds the first time.
+
+### [NarutoStormRevolutioniOS](https://github.com/ibuhs/NarutoStormRevolutioniOS)
+
+Naruto Shippuden: Ultimate Ninja Storm Revolution, CyberConnect2's 2014 fighting game, on a Mac from the intro through the menus, Free Battle and the Ninja World Tournament's island. A script played computer-against-computer team matches on all 39 stages; in 100 minutes of them, 503 of 592 windows held the game's 30 FPS cap, the GPU at most 17% busy. Two matches had crashed as one ended and the next began, with a model drawn while one of its textures was not loaded; such a draw is now skipped for one frame. As in Battle4iOS, the 610 recorded pipelines are built behind a progress screen at launch.
 
 ## Ports by other developers
 
