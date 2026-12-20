@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 65 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 66 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
 
 ## Games
 
