@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-68-brightgreen)
+![Games](https://img.shields.io/badge/games-69-brightgreen)
 
 </div>
 
@@ -85,6 +85,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**LOTRConquestiOS**](https://github.com/ibuhs/LOTRConquestiOS) | The Lord of the Rings: Conquest | 30 FPS, the game's cap, in 7 of 9 windows of a 2-minute first launch, the others at 29.6 and 29.8 | Direct Metal | A short session on the phone; every campaign mission and Instant Action map opened and played for about two minutes on a Mac; shaders built before the game starts |
 | [**BattleForMiddleEarth2iOS**](https://github.com/ibuhs/BattleForMiddleEarth2iOS) | The Lord of the Rings: The Battle for Middle-earth II | 30 FPS, the game's cap, at the start of the first mission, in a first launch of under two minutes | Direct Metal | Start of the campaign on the phone; all 16 missions and 17 skirmish maps opened on a Mac; shaders built before the game starts |
 | [**WatchDogsiOS**](https://github.com/ibuhs/WatchDogsiOS) | Watch Dogs | 30 FPS, the game's cap, in 45 of 48 windows of the last eight minutes of a 14-minute first launch, mean 29.96 | Direct Metal | The first 14 minutes of the story on the phone; most missions of Acts 1 and 2 opened and played for short stretches on a Mac; built-in cheats; shaders built before the game starts |
+| [**NarutoStorm2iOS**](https://github.com/ibuhs/NarutoStorm2iOS) | Naruto Shippuden: Ultimate Ninja Storm 2 | 30 FPS, the game's cap, in the last 16 of 27 windows of a 4.5-minute session, mean 29.9 over all of it | Direct Metal | 4.5 minutes on the phone; village, Free Battle, five story battles and all nine boss battles opened on a Mac; shaders built before the game starts |
 | [**WarInTheNorthiOS**](https://github.com/ibuhs/WarInTheNorthiOS) | The Lord of the Rings: War in the North | 30 FPS, the game's cap, between shader builds; 15.7–27.5 FPS while many new shaders are built | Direct Metal | Start of the story in Bree on the phone; all 26 story levels opened on a Mac; shaders built before the game starts |
 | [**LastRemnantiOS**](https://github.com/ibuhs/LastRemnantiOS) | The Last Remnant | 30 FPS, the game's cap, in 16 of 19 windows of the title and the opening film, the others at 29.0–29.9 | Direct Metal | A 4-minute session up to the first battle on the phone; over 100 places, monster fights and a story battle on a Mac, with one battle crash not diagnosed; both discs, changed by the app; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
@@ -337,6 +338,10 @@ The Lord of the Rings: The Battle for Middle-earth II, EA's 2006 strategy game. 
 ### [WatchDogsiOS](https://github.com/ibuhs/WatchDogsiOS)
 
 Watch Dogs, Ubisoft's 2014 open-world game. In a first launch of 14 minutes on a hot phone, the last eight minutes of play averaged 29.96 FPS against the game's 30 FPS cap, with the GPU 43–81% busy and a longest frame of 148 ms. A console copies 7 GB from the install disc before playing; the app reads that disc where it is. A Cheats panel over the running game switches invincibility, unlimited ammunition, Focus and battery, an indestructible car and the police, partly with the developers' own flags that the retail program still reads. On a Mac, most missions of the first two acts were opened and played for short stretches, and 6,472 recorded pipelines were bundled; building them took 77.6 seconds on the phone the first time. The fixes: memory requests at exact addresses that the runtime rounded up by a page, a wait on the GPU without a pause, and a race when threads are named.
+
+### [NarutoStorm2iOS](https://github.com/ibuhs/NarutoStorm2iOS)
+
+Naruto Shippuden: Ultimate Ninja Storm 2, CyberConnect2's 2010 fighting game. A 4.5-minute session on an iPhone Duo held 30 FPS, with a mean of 29.98 over its last 2.7 minutes and about one processor core busy. On a Mac the Hidden Leaf Village, a Free Battle, five story battles and all nine boss battles were opened. The first fight used to stop the game: nine functions that only jump through a table of functions had been translated as if the table belonged to them, and nine hooks now make that jump. One crash while skipping the opening cutscenes on the Mac is not diagnosed.
 
 ### [WarInTheNorthiOS](https://github.com/ibuhs/WarInTheNorthiOS)
 
