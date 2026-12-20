@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-81-brightgreen)
+![Games](https://img.shields.io/badge/games-82-brightgreen)
 
 </div>
 
@@ -100,6 +100,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SaintsRow3iOS**](https://github.com/ibuhs/SaintsRow3iOS) | Saints Row: The Third | 29.7–30.1 FPS once loaded, at the 30 FPS setting (or up to 60, chosen in Settings); one 2.5-minute session, heat level 2, GPU up to 89% busy | Direct Metal | One short first session on the phone, without a crash; played on a Mac by script: 32 missions, most at their later checkpoints too, the city by day and night, a save loaded after a relaunch, title update and add-ons from the second disc |
 | [**SaintsRow4iOS**](https://github.com/ibuhs/SaintsRow4iOS) | Saints Row IV | 30 FPS held by the port (or the game's own uncapped setting, chosen in Settings): mean 30.0 over the last 3.5 minutes of a 6-minute first session, 28.1 before that | Direct Metal | One phone session without a crash; on a Mac every story mission was opened and played for a minute or two by a script, a save loaded after a relaunch, title update and eight add-ons from the second disc |
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
+| [**HaloReachiOS**](https://github.com/ibuhs/HaloReachiOS) | Halo: Reach | Mean 28.4 FPS after the menus in a 3.5-minute first session on a hot phone; the campaign's rate is 30 | Direct Metal | Unfinished: the first mission on the phone; on a Mac a new game, saves, Firefight and a custom game; the picture breaks up in three later missions; no online play |
 | [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 15 of 19 windows of a first session on a warm phone (mean 29.8, lowest 28.7) | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
@@ -409,6 +410,10 @@ Iron Man, SEGA's 2008 game of the first film, through the desert mission and bey
 ### [MetalGearSolid5iOS](https://github.com/ibuhs/MetalGearSolid5iOS)
 
 Metal Gear Solid V: The Phantom Pain, Kojima Productions' 2015 open-world stealth game on the Fox Engine, on a Mac from a new game into the hospital prologue, parts of Episode 1, and free roam in Afghanistan and Africa. The install disc's four packages are read where they are. The port holds the game at an even 30 FPS by asking Direct3D for two refreshes per picture, and puts its idle job threads to sleep. Work on it has stopped; it has not been played on an iPhone, and one crash while loading is not diagnosed.
+
+### [HaloReachiOS](https://github.com/ibuhs/HaloReachiOS)
+
+Halo: Reach, Bungie's 2010 shooter. A first launch of 3.5 minutes on an iPhone Duo went through the menus into the first mission without a crash, at a mean of 28.4 FPS with pauses of up to 2.7 seconds while new shaders were built. On a Mac a new game, checkpoints, Resume after a relaunch, Firefight and a custom game of Slayer were played. Work on it has stopped. In three later missions large parts of the picture turned into a pattern of wrong colors on the Mac, and the cause is not known.
 
 ### [NarutoStormRevolutioniOS](https://github.com/ibuhs/NarutoStormRevolutioniOS)
 
