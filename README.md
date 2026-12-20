@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-83-brightgreen)
+![Games](https://img.shields.io/badge/games-84-brightgreen)
 
 </div>
 
@@ -102,6 +102,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
 | [**HaloReachiOS**](https://github.com/ibuhs/HaloReachiOS) | Halo: Reach | Mean 28.4 FPS after the menus in a 3.5-minute first session on a hot phone; the campaign's rate is 30 | Direct Metal | Unfinished: the first mission on the phone; on a Mac a new game, saves, Firefight and a custom game; the picture breaks up in three later missions; no online play |
 | [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 15 of 19 windows of a first session on a warm phone (mean 29.8, lowest 28.7) | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
+| [**LegoHarryPotter14iOS**](https://github.com/ibuhs/LegoHarryPotter14iOS) | LEGO Harry Potter: Years 1-4 | 60 FPS, the game's cap, in 105 of 119 windows of a 10-minute first session on a warm phone (mean 59.7, lowest 54.0) | Direct Metal | One phone session without a crash; on a Mac a new game and its first levels, and 184 levels, hubs and cutscene sets from all four school years opened by script; shaders built before the game starts |
 | [**LegoHarryPotter57iOS**](https://github.com/ibuhs/LegoHarryPotter57iOS) | LEGO Harry Potter: Years 5-7 | 30 FPS, the game's cap, in 92 of 105 windows of a 17-minute first session on a warm phone (mean 29.9, lowest 28.5) | Direct Metal | One phone session without a crash, with flicker in the flight over London; on a Mac a new game and its first playable level, and 102 levels, hubs and cutscene sets from all four parts of the story opened and played by script; shaders built before the game starts |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
@@ -419,6 +420,10 @@ Halo: Reach, Bungie's 2010 shooter. A first launch of 3.5 minutes on an iPhone D
 ### [NarutoStormRevolutioniOS](https://github.com/ibuhs/NarutoStormRevolutioniOS)
 
 Naruto Shippuden: Ultimate Ninja Storm Revolution, CyberConnect2's 2014 fighting game, on a Mac from the intro through the menus, Free Battle and the Ninja World Tournament's island. A script played computer-against-computer team matches on all 39 stages; in 100 minutes of them, 503 of 592 windows held the game's 30 FPS cap, the GPU at most 17% busy. Two matches had crashed as one ended and the next began, with a model drawn while one of its textures was not loaded; such a draw is now skipped for one frame. As in Battle4iOS, the 610 recorded pipelines are built behind a progress screen at launch: 8.6 seconds on the iPhone Duo's first launch, after which 3.5 minutes on a warm phone held 30 FPS in 15 of 19 windows and never fell below 28.7.
+
+### [LegoHarryPotter14iOS](https://github.com/ibuhs/LegoHarryPotter14iOS)
+
+LEGO Harry Potter: Years 1-4, Traveller's Tales' 2010 game of the first four films. A first session on the phone, 10 minutes, averaged 59.7 FPS at the game's 60 FPS cap with the GPU 22–91% busy and at most 1.35 GB of memory in use; the longest pause, 566 ms, came with new shaders. On a Mac the game runs from the title through a new game and its first levels, and a save loads after a relaunch. A test command opens any level of the game's own list, and a script has visited 184 of its 371 entries. As in LegoHarryPotter57iOS, two of the game's threads could each wait for the other while a level was read from the disc, so a loading screen lasted for ever; that is fixed. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 11.4 seconds for the 1,100 pipelines of that first version.
 
 ### [LegoHarryPotter57iOS](https://github.com/ibuhs/LegoHarryPotter57iOS)
 
