@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-79-brightgreen)
+![Games](https://img.shields.io/badge/games-80-brightgreen)
 
 </div>
 
@@ -417,6 +417,11 @@ Xbox 360 recompilations with iOS builds by [n-elnouby](https://github.com/n-elno
 | --- | --- | --- |
 | [**LostOdysseyRecomp**](https://github.com/n-elnouby/LostOdysseyRecomp/tree/ios-port) | Lost Odyssey | [docs/IOS.md](https://github.com/n-elnouby/LostOdysseyRecomp/blob/ios-port/docs/IOS.md): iOS and macOS, including iCloud saves |
 | [**re-bluedragon**](https://github.com/n-elnouby/re-bluedragon/tree/ios-port) | Blue Dragon | [docs/IOS.md](https://github.com/n-elnouby/re-bluedragon/blob/ios-port/docs/IOS.md): iOS and macOS, including iCloud saves |
+| [**HaloWarsiOS**](https://github.com/ibuhs/HaloWarsiOS) | Halo Wars | 29.1–30.0 FPS in menus and the opening film and 29.2 at the start of the first mission, in an 89-second first launch; the game's cap is 30 | Direct Metal | Start of the campaign on the phone; all 15 missions and 6 skirmish maps played by script on a Mac without a crash; shaders built before the game starts |
+
+### [HaloWarsiOS](https://github.com/ibuhs/HaloWarsiOS)
+
+Halo Wars, Ensemble Studios' 2009 real-time strategy game. A first launch of 89 seconds on a hot iPhone Duo went through the menus and the opening film at 29.1 to 30.0 FPS and reached the start of the first mission at 29.2, with the GPU at most 27% busy and 1.3 GB of memory in use. On a Mac a script opened all 15 campaign missions and 6 skirmish maps against the computer with the engine's own commands and the menus, and played each for about two minutes without a crash. The port lists twenty small functions that only tables of virtual functions reach and gives one jump table its true length. The recorded shaders are built behind a progress screen at launch.
 
 ## How the ports work
 
