@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-63-brightgreen)
+![Games](https://img.shields.io/badge/games-64-brightgreen)
 
 </div>
 
@@ -82,6 +82,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**DevilMayCry4iOS**](https://github.com/ibuhs/DevilMayCry4iOS) | Devil May Cry 4 | 59.5 FPS or more in 178 of 194 windows of a 17-minute session on a Mac | Direct Metal | Opening, saving and loading on a Mac; all 20 missions and Bloody Palace opened and played for about 25 seconds per room; shaders built before the game starts |
 | [**XMenOfficialGameiOS**](https://github.com/ibuhs/XMenOfficialGameiOS) | X-Men: The Official Game | 59.5 FPS or more in 40 of 44 windows of a 4-minute first launch | Direct Metal | Opening and a new profile on the phone; every level opened and played for two and a half minutes on a Mac; shaders built before the game starts |
 | [**SplinterCellBlacklistiOS**](https://github.com/ibuhs/SplinterCellBlacklistiOS) | Splinter Cell: Blacklist | 30 FPS, the game's cap, in 13 of 19 gameplay windows of a 7-minute first launch, mean 29.3 | Direct Metal | Opening mission on the phone, with both discs; every campaign mission opened and played for short stretches on a Mac; shaders built before the game starts |
+| [**LOTRConquestiOS**](https://github.com/ibuhs/LOTRConquestiOS) | The Lord of the Rings: Conquest | 30 FPS, the game's cap, in 7 of 9 windows of a 2-minute first launch, the others at 29.6 and 29.8 | Direct Metal | A short session on the phone; every campaign mission and Instant Action map opened and played for about two minutes on a Mac; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
 
@@ -320,6 +321,10 @@ X-Men: The Official Game, Z-Axis's 2006 game of the third film, with Wolverine, 
 ### [SplinterCellBlacklistiOS](https://github.com/ibuhs/SplinterCellBlacklistiOS)
 
 Tom Clancy's Splinter Cell: Blacklist, Ubisoft Toronto's 2013 stealth game, from a new game into the opening mission on the phone. The game takes turns between its two discs, so the app keeps both images and answers the game's request for the other one by itself. In a first launch of 7 minutes, 13 of 19 gameplay windows held the 30 FPS cap with a mean of 29.3; most of the slower ones were building new shaders. On a Mac, every campaign mission and eight side missions were opened and played for short stretches without a crash. The fixes: a menu jump table translated wrongly, a wait on the GPU that held a whole processor core, and a race when threads are named.
+
+### [LOTRConquestiOS](https://github.com/ibuhs/LOTRConquestiOS)
+
+The Lord of the Rings: Conquest, Pandemic Studios' 2009 battle game. In a first launch of just over 2 minutes on the phone, 7 of 9 windows held the 30 FPS cap, with the GPU at most 61% busy. On a Mac all 15 missions of both campaigns, the training and the 13 Instant Action maps were opened and played for about two minutes each by a scripted gamepad without a crash, which recorded 5,124 pipelines for the startup build; that build took 34.8 seconds on the phone. The fixes: four jump tables read past their ends, a wait for visibility answers that held a whole processor core, and a copier that kept retrying to fill a hard disk cache that does not exist.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
