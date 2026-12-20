@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-76-brightgreen)
+![Games](https://img.shields.io/badge/games-77-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 66 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 67 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. Contributions are welcome.
 
 ## Games
 
@@ -97,6 +97,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**TerminatorSalvationiOS**](https://github.com/ibuhs/TerminatorSalvationiOS) | Terminator Salvation | On a Mac, mean 56.1 FPS over five minutes of level 2 (at most 60); 18–41 FPS on average while other programs kept the processor fully loaded | Direct Metal | Installed on the phone, not yet opened there; all 18 levels opened at 51 checkpoints and played by a script on a Mac; shaders built before the game starts |
 | [**IronMan2iOS**](https://github.com/ibuhs/IronMan2iOS) | Iron Man 2 | 30 FPS, the game's cap, in 59 of 61 windows of ten minutes of play | Direct Metal | First mission and the start of the second on the phone; all eleven mission levels run on a Mac; shaders built before the game starts |
 | [**ironManiOS**](https://github.com/ibuhs/ironManiOS) | Iron Man | Mean 59.6 FPS against the game's 60 FPS cap in the first 11 minutes of play | Direct Metal | Start of the story playable, through the desert mission; all 13 missions run on a Mac; shaders built before the game starts |
+| [**SaintsRow3iOS**](https://github.com/ibuhs/SaintsRow3iOS) | Saints Row: The Third | On a Mac, mean 29.7 FPS over 40 minutes at the 30 FPS setting, loading screens included (or up to 60, chosen in Settings), with the GPU at most 44% busy | Direct Metal | Installed on the phone, not yet opened there; played on a Mac by script: 22 missions at their start and later checkpoints, the city by day and night, a save loaded after a relaunch, title update and add-ons from the second disc |
 
 ### [RivalsiOS](https://github.com/ibuhs/RivalsiOS)
 
@@ -385,6 +386,10 @@ The Chronicles of Narnia: Prince Caspian, Traveller's Tales' 2008 action game of
 ### [TerminatorSalvationiOS](https://github.com/ibuhs/TerminatorSalvationiOS)
 
 Terminator Salvation, GRIN's 2009 third-person shooter of the film, on its Diesel engine. On a Mac a script opened all 18 levels at 51 checkpoints and played each for over a minute; level 2 averaged 56.1 FPS over five minutes, at most 60, with the GPU at most 32% busy. The port fixes a black screen at the start, where the game's sound engine was closed while it was still being asked for sound, and keeps a script error from ending the app. The recorded shaders are built behind a progress screen at launch.
+
+### [SaintsRow3iOS](https://github.com/ibuhs/SaintsRow3iOS)
+
+Saints Row: The Third, Volition's 2011 open-world game, from The Full Package. It has been played on a Mac only so far. The second disc's title update is applied to the executable before translation and mounted again at launch, and the four add-on packages are read where they are. A script opened 22 missions through the game's own Lua functions, most at their later checkpoints too, and moved through the city by day and night. The game has no frame limit of its own, so the port holds it at 30 FPS, or at 60 if the player chooses. Two threads that spun while they waited, one for the network and one for the sound mixer, now sleep.
 
 ### [IronMan2iOS](https://github.com/ibuhs/IronMan2iOS)
 
