@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-85-brightgreen)
+![Games](https://img.shields.io/badge/games-86-brightgreen)
 
 </div>
 
@@ -75,7 +75,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**LanterniOS**](https://github.com/ibuhs/LanterniOS) | Green Lantern: Rise of the Manhunters | 30 FPS, the game's cap, in all 22 windows of 3.7 minutes of play | Direct Metal | Start of the story playable; all ten levels run on a Mac; shaders built before the game starts |
 | [**AssassinsCreed2iOS**](https://github.com/ibuhs/AssassinsCreed2iOS) | Assassin's Creed II | 30 FPS at the title after resume in an 81-second test, heat 2 | Direct Metal | Abstergo checkpoint reloaded on Mac |
 | [**AssassinsCreedBrotherhoodiOS**](https://github.com/ibuhs/AssassinsCreedBrotherhoodiOS) | Assassin's Creed Brotherhood | 29.7–30.0 FPS during startup and recap after resume in an 84-second test, heat 2 | Direct Metal | Mass Exodus save reloaded on Mac |
-| [**AssassinCreedRevelationsiOS**](https://github.com/ibuhs/AssassinCreedRevelationsiOS) | Assassin's Creed Revelations | 29.9–30.0 FPS in four minutes on Animus Island, build 2 | Direct Metal | Story Mode opening on Duo, Sequence 1 in Masyaf on Mac. Menu audio can stutter |
+| [**AssassinCreedRevelationsiOS**](https://github.com/ibuhs/AssassinCreedRevelationsiOS) | Assassin's Creed Revelations | 29.9–30.0 FPS in four minutes on Animus Island, build 2 | Direct Metal | Story Mode opening on Duo, Sequence 1 in Masyaf on Mac |
 | [**AssassinsCreed3iOS**](https://github.com/ibuhs/AssassinsCreed3iOS) | Assassin's Creed III | 59.9–60.1 FPS in 90 of 96 windows in the opening jungle on a Mac | Direct Metal | Opening of the campaign on a Mac; Disc 1 only; multiplayer not available; shaders built before the game starts |
 | [**CaptainAmericaiOS**](https://github.com/ibuhs/CaptainAmericaiOS) | Captain America: Super Soldier | 59.8–60.1 FPS in 86 of 91 windows of 7.7 minutes on the phone, from the title into the prologue | Direct Metal | Prologue on the phone and on a Mac; shaders built before the game starts |
 | [**CODAdvancedWarfareiOS**](https://github.com/ibuhs/CODAdvancedWarfareiOS) | Call of Duty: Advanced Warfare | 537 of 724 windows at 59.9 FPS or more over all 15 later campaign maps on a Mac | Direct Metal | Every campaign map opened and played for a few minutes on a Mac; install disc's packages installed by the app; Multiplayer and Exo Survival not available; shaders built before the game starts |
@@ -100,6 +100,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SaintsRow3iOS**](https://github.com/ibuhs/SaintsRow3iOS) | Saints Row: The Third | 29.7–30.1 FPS once loaded, at the 30 FPS setting (or up to 60, chosen in Settings); one 2.5-minute session, heat level 2, GPU up to 89% busy | Direct Metal | One short first session on the phone, without a crash; played on a Mac by script: 32 missions, most at their later checkpoints too, the city by day and night, a save loaded after a relaunch, title update and add-ons from the second disc |
 | [**SaintsRow4iOS**](https://github.com/ibuhs/SaintsRow4iOS) | Saints Row IV | 30 FPS held by the port (or the game's own uncapped setting, chosen in Settings): mean 30.0 over the last 3.5 minutes of a 6-minute first session, 28.1 before that | Direct Metal | One phone session without a crash; on a Mac every story mission was opened and played for a minute or two by a script, a save loaded after a relaunch, title update and eight add-ons from the second disc |
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
+| [**MetalGearSolidHDiOS**](https://github.com/ibuhs/MetalGearSolidHDiOS) | Metal Gear Solid HD Collection | Never run on an iPhone; 51 to 60 FPS in Metal Gear Solid 2 and up to 60 in Peace Walker on a Mac | Direct Metal | Unfinished and stopped: the iPhone app was never built. Metal Gear Solid 2, 3 and Peace Walker start and draw correctly in the parts looked at on a Mac |
 | [**HaloReachiOS**](https://github.com/ibuhs/HaloReachiOS) | Halo: Reach | Mean 28.4 FPS after the menus in a 3.5-minute first session on a hot phone; the campaign's rate is 30 | Direct Metal | Unfinished: the first mission on the phone; on a Mac a new game, saves, Firefight and a custom game; the picture breaks up in three later missions; no online play |
 | [**Halo4iOS**](https://github.com/ibuhs/Halo4iOS) | Halo 4 | About 30 FPS, the campaign's rate, on a Mac; not played on an iPhone | Direct Metal | Unfinished: all 77 start points of the campaign opened and played by script on a Mac; opening Infinity sometimes crashes; no online play |
 | [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 15 of 19 windows of a first session on a warm phone (mean 29.8, lowest 28.7) | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
@@ -413,6 +414,10 @@ Iron Man, SEGA's 2008 game of the first film, through the desert mission and bey
 ### [MetalGearSolid5iOS](https://github.com/ibuhs/MetalGearSolid5iOS)
 
 Metal Gear Solid V: The Phantom Pain, Kojima Productions' 2015 open-world stealth game on the Fox Engine, on a Mac from a new game into the hospital prologue, parts of Episode 1, and free roam in Afghanistan and Africa. The install disc's four packages are read where they are. The port holds the game at an even 30 FPS by asking Direct3D for two refreshes per picture, and puts its idle job threads to sleep. Work on it has stopped; it has not been played on an iPhone, and one crash while loading is not diagnosed.
+
+### [MetalGearSolidHDiOS](https://github.com/ibuhs/MetalGearSolidHDiOS)
+
+Metal Gear Solid HD Collection, the 2011 set with Metal Gear Solid 2, Metal Gear Solid 3 and Peace Walker, on two discs. All three games start on a Mac, and a new game was begun in Metal Gear Solid 2 and Peace Walker. Work on it has stopped: the iPhone app was never built, so nothing here has run on a phone.
 
 ### [HaloReachiOS](https://github.com/ibuhs/HaloReachiOS)
 
