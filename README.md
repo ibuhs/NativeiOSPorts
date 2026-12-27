@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-87-brightgreen)
+![Games](https://img.shields.io/badge/games-90-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 76 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 79 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
 
 ## Games
 
@@ -102,6 +102,9 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
 | [**MetalGearSolidHDiOS**](https://github.com/ibuhs/MetalGearSolidHDiOS) | Metal Gear Solid HD Collection | Never run on an iPhone; 51 to 60 FPS in Metal Gear Solid 2 and up to 60 in Peace Walker on a Mac | Direct Metal | Unfinished and stopped: the iPhone app was never built. Metal Gear Solid 2, 3 and Peace Walker start and draw correctly in the parts looked at on a Mac |
 | [**NFSMostWanted2012iOS**](https://github.com/ibuhs/NFSMostWanted2012iOS) | Need for Speed: Most Wanted (2012) | The game's 30 FPS cap: mean 29.9 on a cool phone, 29.3 over 15 minutes on a hot one | Direct Metal | Running on the phone: the opening and free driving in the city. No race has been finished in testing; shaders built before the game starts |
+| [**UltraStreetFighter4iOS**](https://github.com/ibuhs/UltraStreetFighter4iOS) | Ultra Street Fighter IV | 60 FPS in fights on a Mac: a mean of 16.67 to 16.75 ms per picture; not played on an iPhone | Direct Metal | Arcade, trials, two players and saves on a Mac; all 44 characters fought and all 28 stages loaded in 46 matches of the computer against itself, without a crash; no online play; shaders built before the game starts |
+| [**DeusExHumanRevolutioniOS**](https://github.com/ibuhs/DeusExHumanRevolutioniOS) | Deus Ex: Human Revolution | 30 FPS, the game's cap, in a Detroit street on a Mac; not played on an iPhone | Direct Metal | New game, saves and both disc changes on a Mac; 56 areas of the story and The Missing Link opened and played for about 25 seconds each, without a crash; shaders built before the game starts |
+| [**GhostReconFutureSoldieriOS**](https://github.com/ibuhs/GhostReconFutureSoldieriOS) | Ghost Recon: Future Soldier | 29.7–30.0 FPS on a Mac, the game's cap being 30; not played on an iPhone | Direct Metal | New campaign, saves and checkpoints on a Mac; all 13 missions opened and played by a script for a few minutes each, and the first Guerrilla wave; no online play; shaders built before the game starts |
 | [**HaloReachiOS**](https://github.com/ibuhs/HaloReachiOS) | Halo: Reach | Mean 28.4 FPS after the menus in a 3.5-minute first session on a hot phone; the campaign's rate is 30 | Direct Metal | Unfinished: the first mission on the phone; on a Mac a new game, saves, Firefight and a custom game; the picture breaks up in three later missions; no online play |
 | [**Halo4iOS**](https://github.com/ibuhs/Halo4iOS) | Halo 4 | About 30 FPS, the campaign's rate, on a Mac; not played on an iPhone | Direct Metal | Unfinished: all 77 start points of the campaign opened and played by script on a Mac; opening Infinity sometimes crashes; no online play |
 | [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 15 of 19 windows of a first session on a warm phone (mean 29.8, lowest 28.7) | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
@@ -423,6 +426,18 @@ Metal Gear Solid HD Collection, the 2011 set with Metal Gear Solid 2, Metal Gear
 ### [NFSMostWanted2012iOS](https://github.com/ibuhs/NFSMostWanted2012iOS)
 
 Need for Speed: Most Wanted, Criterion's 2012 game, from the opening film into free driving through Fairhaven. On an iPhone Duo the city ran at its 30 FPS cap, with a mean of 29.9 on a cool phone and 29.3 over 15 minutes on a hot one, where the GPU was up to 90% busy. A small launcher loads the game itself as a module. Three faults were found by playing it on the phone: white flashes from command buffers that the renderer skipped in one half of the picture, screeches from old sound played ahead of new sounds, and a crash when two threads took the same entry from a list.
+
+### [UltraStreetFighter4iOS](https://github.com/ibuhs/UltraStreetFighter4iOS)
+
+Ultra Street Fighter IV, Capcom's 2014 fighting game, on a Mac: an Arcade run into the sixth fight, trials, two players on two controllers, and 46 matches of the computer against itself that took in all 44 characters and all 28 stages. Everything is on the disc. The game's frame timer kept a processor core busy between the finished picture and the screen; the app now sleeps through most of that wait and measures how late its sleeps end, because a fixed margin cost 1.6 frames a second. The touch controls show the six punches and kicks in two rows.
+
+### [DeusExHumanRevolutioniOS](https://github.com/ibuhs/DeusExHumanRevolutioniOS)
+
+Deus Ex: Human Revolution, the Director's Cut on two discs, on a Mac. A test command opened 56 areas from every part of the story and The Missing Link, each played for about 25 seconds without a crash, which recorded 10,583 pipelines for the startup build. The app changes between the two discs by itself. Characters blinked to flat gold shapes, because the renderer read vertices from the game's memory after the game had written the next frame over them; the app now copies them when each command is read.
+
+### [GhostReconFutureSoldieriOS](https://github.com/ibuhs/GhostReconFutureSoldieriOS)
+
+Tom Clancy's Ghost Recon: Future Soldier, Ubisoft's 2012 tactical shooter, on a Mac. A test command opened the prologue and the twelve missions after it, and a script played them for a few minutes each, with fights, failures and returns to the last checkpoint. The game keeps its compiled mission scripts in a second program on the disc, which the port translates as well. Ground and rock vanished for single frames with the renderer's fast visibility answers, so this port uses the exact ones.
 
 ### [HaloReachiOS](https://github.com/ibuhs/HaloReachiOS)
 
