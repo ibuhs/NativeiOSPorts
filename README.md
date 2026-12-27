@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-90-brightgreen)
+![Games](https://img.shields.io/badge/games-96-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 79 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 85 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
 
 ## Games
 
@@ -102,6 +102,12 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
 | [**MetalGearSolidHDiOS**](https://github.com/ibuhs/MetalGearSolidHDiOS) | Metal Gear Solid HD Collection | Never run on an iPhone; 51 to 60 FPS in Metal Gear Solid 2 and up to 60 in Peace Walker on a Mac | Direct Metal | Unfinished and stopped: the iPhone app was never built. Metal Gear Solid 2, 3 and Peace Walker start and draw correctly in the parts looked at on a Mac |
 | [**NFSMostWanted2012iOS**](https://github.com/ibuhs/NFSMostWanted2012iOS) | Need for Speed: Most Wanted (2012) | The game's 30 FPS cap: mean 29.9 on a cool phone, 29.3 over 15 minutes on a hot one | Direct Metal | Running on the phone: the opening and free driving in the city. No race has been finished in testing; shaders built before the game starts |
+| [**DarksidersiOS**](https://github.com/ibuhs/DarksidersiOS) | Darksiders | 59.4–60.0 FPS in play on a Mac outside long frames from first-use shaders and loading, or 30 as a setting; not played on an iPhone | Direct Metal | New game, films, saves and Continue on a Mac; 55 of the 227 regions opened and played for about 20 seconds each; one tunnel region ends the game when a test command opens it directly; shaders built before the game starts |
+| [**Darksiders2iOS**](https://github.com/ibuhs/Darksiders2iOS) | Darksiders II | 59.6–60.0 FPS in the open world on a Mac outside long frames from first-use shaders and loading, or 30 as a setting; not played on an iPhone | Direct Metal | New game, films, saves and Continue on a Mac; 127 regions in seven worlds opened and played for about 20 seconds each; six of them ended the game when a test command opened them and opened normally on the next try; shaders built before the game starts |
+| [**RaceDriverGRIDiOS**](https://github.com/ibuhs/RaceDriverGRIDiOS) | GRID | 30.0 FPS, the game's cap, in 8 of 9 measured windows of a race with 8 cars on a Mac; not played on an iPhone | Direct Metal | Races on 11 circuits and city tracks, one to its results, a saved profile, replay and flashback on a Mac; no online play; shaders built before the game starts |
+| [**GRID2iOS**](https://github.com/ibuhs/GRID2iOS) | GRID 2 | 30.0 FPS, the game's cap, in 12 of 12 measured windows of a night race with 12 cars on a Mac; not played on an iPhone | Direct Metal | The first career races, custom events by day and night, a saved career, replay and flashback on a Mac; add-on cars stay locked; no online play; shaders built before the game starts |
+| [**GRIDAutosportiOS**](https://github.com/ibuhs/GRIDAutosportiOS) | GRID Autosport | 30.0 FPS, the game's cap, in 12 of 12 measured windows of a race with 16 cars on a Mac; not played on an iPhone | Direct Metal | A career race with 16 cars, custom events in six classes, a saved career and flashback on a Mac; no online play; shaders built before the game starts |
+| [**DishonorediOS**](https://github.com/ibuhs/DishonorediOS) | Dishonored | 29.8 FPS on average in the first city level on a Mac, with a 30 FPS cap; not played on an iPhone | Direct Metal | New game to Dunwall Tower, autosave and Continue on a Mac; 68 maps of the game and its add-ons opened and played for about 40 seconds each in one session, without a crash; needs the title update from the second disc; no English voices on the European disc; shaders built before the game starts |
 | [**UltraStreetFighter4iOS**](https://github.com/ibuhs/UltraStreetFighter4iOS) | Ultra Street Fighter IV | 60 FPS in fights on a Mac: a mean of 16.67 to 16.75 ms per picture; not played on an iPhone | Direct Metal | Arcade, trials, two players and saves on a Mac; all 44 characters fought and all 28 stages loaded in 46 matches of the computer against itself, without a crash; no online play; shaders built before the game starts |
 | [**DeusExHumanRevolutioniOS**](https://github.com/ibuhs/DeusExHumanRevolutioniOS) | Deus Ex: Human Revolution | 30 FPS, the game's cap, in a Detroit street on a Mac; not played on an iPhone | Direct Metal | New game, saves and both disc changes on a Mac; 56 areas of the story and The Missing Link opened and played for about 25 seconds each, without a crash; shaders built before the game starts |
 | [**GhostReconFutureSoldieriOS**](https://github.com/ibuhs/GhostReconFutureSoldieriOS) | Ghost Recon: Future Soldier | 29.7–30.0 FPS on a Mac, the game's cap being 30; not played on an iPhone | Direct Metal | New campaign, saves and checkpoints on a Mac; all 13 missions opened and played by a script for a few minutes each, and the first Guerrilla wave; no online play; shaders built before the game starts |
@@ -426,6 +432,30 @@ Metal Gear Solid HD Collection, the 2011 set with Metal Gear Solid 2, Metal Gear
 ### [NFSMostWanted2012iOS](https://github.com/ibuhs/NFSMostWanted2012iOS)
 
 Need for Speed: Most Wanted, Criterion's 2012 game, from the opening film into free driving through Fairhaven. On an iPhone Duo the city ran at its 30 FPS cap, with a mean of 29.9 on a cool phone and 29.3 over 15 minutes on a hot one, where the GPU was up to 90% busy. A small launcher loads the game itself as a module. Three faults were found by playing it on the phone: white flashes from command buffers that the renderer skipped in one half of the picture, screeches from old sound played ahead of new sounds, and a crash when two threads took the same entry from a list.
+
+### [DarksidersiOS](https://github.com/ibuhs/DarksidersiOS)
+
+Darksiders, Vigil's 2010 action adventure, on a Mac: a new game with its films, Continue after a restart, and 55 regions of the world opened by a test command, caves, the flying section and boss rooms among them. The game makes its graphics command queue a second time while it loads, and the renderer went on from the old place in it, so a loading screen could last forever; a hook now starts both at the same place. The game has no frame limit of its own, so the app adds a 60 or 30 FPS setting.
+
+### [Darksiders2iOS](https://github.com/ibuhs/Darksiders2iOS)
+
+Darksiders II, the 2012 sequel, on a Mac: a new game with its films, Continue after a restart, and 127 regions in seven worlds opened by a test command. It shares the first game's engine and needed the same two pieces: the graphics command queue that is made a second time during loading, and a frame limit of 60 or 30 FPS as a setting.
+
+### [RaceDriverGRIDiOS](https://github.com/ibuhs/RaceDriverGRIDiOS)
+
+GRID, Codemasters' 2008 racing game, on a Mac: races with 8 or 12 cars on 11 circuits and city tracks, one of them to its results, a saved profile after a restart, instant replay and flashback.
+
+### [GRID2iOS](https://github.com/ibuhs/GRID2iOS)
+
+GRID 2, from 2013, on a Mac: the first career races, custom races, touge, faceoff and checkpoint events by day and night, and a saved career after a restart. Four tables in its film player had been read too short and are now given in full, and a sign-in screen that never closed is answered. The game's offer of an online purchase is skipped, as the store cannot be opened; the cars that belong to it stay locked.
+
+### [GRIDAutosportiOS](https://github.com/ibuhs/GRIDAutosportiOS)
+
+GRID Autosport, from 2014, on a Mac: a career race with 16 cars, events in the touring, endurance, open-wheel, tuner, street and demolition derby classes, and a saved career after a restart. It is built on GRID 2's engine and needed most of the same fixes.
+
+### [DishonorediOS](https://github.com/ibuhs/DishonorediOS)
+
+Dishonored, the European Game of the Year Edition on two discs, on a Mac: a new game up to Dunwall Tower, Continue after a restart, and 68 maps of the game and its three story and challenge add-ons, opened by a test command and played for about 40 seconds each. This edition holds the English text but lists only French, German, Italian and Spanish, so the game answered in French on an English device. It now shows English text and takes the voices from the languages the disc has. The second disc holds the title update, which the app needs to start.
 
 ### [UltraStreetFighter4iOS](https://github.com/ibuhs/UltraStreetFighter4iOS)
 
