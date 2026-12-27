@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-86-brightgreen)
+![Games](https://img.shields.io/badge/games-87-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 75 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 76 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
 
 ## Games
 
@@ -101,6 +101,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**SaintsRow4iOS**](https://github.com/ibuhs/SaintsRow4iOS) | Saints Row IV | 30 FPS held by the port (or the game's own uncapped setting, chosen in Settings): mean 30.0 over the last 3.5 minutes of a 6-minute first session, 28.1 before that | Direct Metal | One phone session without a crash; on a Mac every story mission was opened and played for a minute or two by a script, a save loaded after a relaunch, title update and eight add-ons from the second disc |
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
 | [**MetalGearSolidHDiOS**](https://github.com/ibuhs/MetalGearSolidHDiOS) | Metal Gear Solid HD Collection | Never run on an iPhone; 51 to 60 FPS in Metal Gear Solid 2 and up to 60 in Peace Walker on a Mac | Direct Metal | Unfinished and stopped: the iPhone app was never built. Metal Gear Solid 2, 3 and Peace Walker start and draw correctly in the parts looked at on a Mac |
+| [**NFSMostWanted2012iOS**](https://github.com/ibuhs/NFSMostWanted2012iOS) | Need for Speed: Most Wanted (2012) | The game's 30 FPS cap: mean 29.9 on a cool phone, 29.3 over 15 minutes on a hot one | Direct Metal | Running on the phone: the opening and free driving in the city. No race has been finished in testing; shaders built before the game starts |
 | [**HaloReachiOS**](https://github.com/ibuhs/HaloReachiOS) | Halo: Reach | Mean 28.4 FPS after the menus in a 3.5-minute first session on a hot phone; the campaign's rate is 30 | Direct Metal | Unfinished: the first mission on the phone; on a Mac a new game, saves, Firefight and a custom game; the picture breaks up in three later missions; no online play |
 | [**Halo4iOS**](https://github.com/ibuhs/Halo4iOS) | Halo 4 | About 30 FPS, the campaign's rate, on a Mac; not played on an iPhone | Direct Metal | Unfinished: all 77 start points of the campaign opened and played by script on a Mac; opening Infinity sometimes crashes; no online play |
 | [**NarutoStormRevolutioniOS**](https://github.com/ibuhs/NarutoStormRevolutioniOS) | Naruto Shippuden: Ultimate Ninja Storm Revolution | 30 FPS, the game's cap, in 15 of 19 windows of a first session on a warm phone (mean 29.8, lowest 28.7) | Direct Metal | Free Battle on all 39 stages, Ninja World Tournament's island; Online Battle not available; shaders built before the game starts |
@@ -418,6 +419,10 @@ Metal Gear Solid V: The Phantom Pain, Kojima Productions' 2015 open-world stealt
 ### [MetalGearSolidHDiOS](https://github.com/ibuhs/MetalGearSolidHDiOS)
 
 Metal Gear Solid HD Collection, the 2011 set with Metal Gear Solid 2, Metal Gear Solid 3 and Peace Walker, on two discs. All three games start on a Mac, and a new game was begun in Metal Gear Solid 2 and Peace Walker. Work on it has stopped: the iPhone app was never built, so nothing here has run on a phone.
+
+### [NFSMostWanted2012iOS](https://github.com/ibuhs/NFSMostWanted2012iOS)
+
+Need for Speed: Most Wanted, Criterion's 2012 game, from the opening film into free driving through Fairhaven. On an iPhone Duo the city ran at its 30 FPS cap, with a mean of 29.9 on a cool phone and 29.3 over 15 minutes on a hot one, where the GPU was up to 90% busy. A small launcher loads the game itself as a module. Three faults were found by playing it on the phone: white flashes from command buffers that the renderer skipped in one half of the picture, screeches from old sound played ahead of new sounds, and a crash when two threads took the same entry from a list.
 
 ### [HaloReachiOS](https://github.com/ibuhs/HaloReachiOS)
 
