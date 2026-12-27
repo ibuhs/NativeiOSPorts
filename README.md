@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-96-brightgreen)
+![Games](https://img.shields.io/badge/games-100-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 85 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 89 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
 
 ## Games
 
@@ -102,6 +102,10 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MetalGearSolid5iOS**](https://github.com/ibuhs/MetalGearSolid5iOS) | Metal Gear Solid V: The Phantom Pain | Held at 30 FPS by the port, 60 in Settings; mean 23 to 27 FPS on a Mac that was running many other games | Direct Metal | Unfinished: New Game, the first half of the prologue, parts of Episode 1 and free roam on a Mac; not played on an iPhone yet; Metal Gear Online not supported |
 | [**MetalGearSolidHDiOS**](https://github.com/ibuhs/MetalGearSolidHDiOS) | Metal Gear Solid HD Collection | Never run on an iPhone; 51 to 60 FPS in Metal Gear Solid 2 and up to 60 in Peace Walker on a Mac | Direct Metal | Unfinished and stopped: the iPhone app was never built. Metal Gear Solid 2, 3 and Peace Walker start and draw correctly in the parts looked at on a Mac |
 | [**NFSMostWanted2012iOS**](https://github.com/ibuhs/NFSMostWanted2012iOS) | Need for Speed: Most Wanted (2012) | The game's 30 FPS cap: mean 29.9 on a cool phone, 29.3 over 15 minutes on a hot one | Direct Metal | Running on the phone: the opening and free driving in the city. No race has been finished in testing; shaders built before the game starts |
+| [**HAWXiOS**](https://github.com/ibuhs/HAWXiOS) | Tom Clancy's H.A.W.X | 59.3–60.1 FPS in 20 of 24 measured windows on a quiet Mac, 47.7–55.3 in four with one long pause each; not played on an iPhone | Direct Metal | New campaign, the replay and debriefing after a mission, and a loaded save on a Mac; all 19 missions opened and flown by script; missions were ended by a test command, so the campaign's own step to the next one has not been seen; no online play; shaders built before the game starts |
+| [**HAWX2iOS**](https://github.com/ibuhs/HAWX2iOS) | Tom Clancy's H.A.W.X 2 | 29.96 FPS on average on a quiet Mac, with a 30 FPS cap; not played on an iPhone | Direct Metal | The first mission from the runway to its first checkpoint and Continue Story on a Mac; all 20 story missions opened and flown by script; Uplay in the menu closes the app; no online play; shaders built before the game starts |
+| [**Fable2iOS**](https://github.com/ibuhs/Fable2iOS) | Fable II | 29.4–30.0 FPS in play on a quiet Mac, with a 30 FPS cap; not played on an iPhone | Direct Metal | New game with its opening film, the first walk through Bowerstone Old Town and Continue on a Mac; 47 regions, caves, tombs and demon doors opened and played for about a minute and a half each, without a crash; no online co-op; shaders built before the game starts |
+| [**Fable3iOS**](https://github.com/ibuhs/Fable3iOS) | Fable III | 29.4–30.0 FPS in play on a quiet Mac, with a 30 FPS cap; not played on an iPhone | Direct Metal | New game with its opening film, the walk out to the castle's terrace and Continue on a Mac; 43 regions, caves and demon doors opened and played for about two minutes each, without a crash; no online co-op; shaders built before the game starts |
 | [**DarksidersiOS**](https://github.com/ibuhs/DarksidersiOS) | Darksiders | 59.4–60.0 FPS in play on a Mac outside long frames from first-use shaders and loading, or 30 as a setting; not played on an iPhone | Direct Metal | New game, films, saves and Continue on a Mac; 55 of the 227 regions opened and played for about 20 seconds each; one tunnel region ends the game when a test command opens it directly; shaders built before the game starts |
 | [**Darksiders2iOS**](https://github.com/ibuhs/Darksiders2iOS) | Darksiders II | 59.6–60.0 FPS in the open world on a Mac outside long frames from first-use shaders and loading, or 30 as a setting; not played on an iPhone | Direct Metal | New game, films, saves and Continue on a Mac; 127 regions in seven worlds opened and played for about 20 seconds each; six of them ended the game when a test command opened them and opened normally on the next try; shaders built before the game starts |
 | [**RaceDriverGRIDiOS**](https://github.com/ibuhs/RaceDriverGRIDiOS) | GRID | 30.0 FPS, the game's cap, in 8 of 9 measured windows of a race with 8 cars on a Mac; not played on an iPhone | Direct Metal | Races on 11 circuits and city tracks, one to its results, a saved profile, replay and flashback on a Mac; no online play; shaders built before the game starts |
@@ -432,6 +436,22 @@ Metal Gear Solid HD Collection, the 2011 set with Metal Gear Solid 2, Metal Gear
 ### [NFSMostWanted2012iOS](https://github.com/ibuhs/NFSMostWanted2012iOS)
 
 Need for Speed: Most Wanted, Criterion's 2012 game, from the opening film into free driving through Fairhaven. On an iPhone Duo the city ran at its 30 FPS cap, with a mean of 29.9 on a cool phone and 29.3 over 15 minutes on a hot one, where the GPU was up to 90% busy. A small launcher loads the game itself as a module. Three faults were found by playing it on the phone: white flashes from command buffers that the renderer skipped in one half of the picture, screeches from old sound played ahead of new sounds, and a crash when two threads took the same entry from a list.
+
+### [HAWXiOS](https://github.com/ibuhs/HAWXiOS)
+
+Tom Clancy's H.A.W.X, Ubisoft's 2009 flight game, on a Mac: a new campaign, all 19 missions opened by a test command and flown by script over desert, city, jungle and sea, the cameras with the assistance off, and a save loaded after a restart. Two threads could each make the game's one statistics object, which left a processor core busy and the log full of warnings; it is now made once.
+
+### [HAWX2iOS](https://github.com/ibuhs/HAWX2iOS)
+
+Tom Clancy's H.A.W.X 2, from 2010, on a Mac: take-off and flight to the first checkpoint, Continue Story after a restart, and all 20 story missions opened by a test command and flown by script, with the carrier, gunship, night vision and drone sections. A function of two instructions that only a table names had been missed, which ended the app after the opening films.
+
+### [Fable2iOS](https://github.com/ibuhs/Fable2iOS)
+
+Fable II, Lionhead's 2008 role-playing game, on a Mac: a new game with its opening film, a save continued after a restart, and 47 places in Albion opened by a test command and played with fights, spells and different times of day. Its drawing thread kept taking the renderer's lock back before the thread that waited for it could run, which left the screen black for up to 95 seconds; the lock is now handed to the waiting thread, and places load in 3 to 13 seconds.
+
+### [Fable3iOS](https://github.com/ibuhs/Fable3iOS)
+
+Fable III, from 2010, on a Mac: a new game with its opening film up to the castle's terrace, a save continued after a restart, and 43 places opened by a test command and played with fights, spells and different times of day. It needed the second game's fix for the renderer's lock, and one table in its texture unpacker given in full, without which the app ended right after the logos.
 
 ### [DarksidersiOS](https://github.com/ibuhs/DarksidersiOS)
 
