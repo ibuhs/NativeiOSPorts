@@ -8,6 +8,7 @@
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
 ![Games](https://img.shields.io/badge/games-103-brightgreen)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support%20my%20work-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/ibuhs)
 
 </div>
 
