@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-100-brightgreen)
+![Games](https://img.shields.io/badge/games-101-brightgreen)
 
 </div>
 
@@ -17,7 +17,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 
 ## All in one app
 
-[**Xenith**](https://github.com/ibuhs/Xenith) puts 89 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
+[**Xenith**](https://github.com/ibuhs/Xenith) puts 90 of these games in one app: a library with full-screen art where you import your own discs, switch between games without leaving the app, and keep saves, storage and play time in one place. It plays Nintendo Switch and Switch 2 games you build from your own files as well, with [NX 18 inside Xenith](https://github.com/ibuhs/Xenith/blob/main/switch/nx18/README.md). Contributions are welcome.
 
 ## Games
 
@@ -67,6 +67,7 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MarvelUltimateiOS**](https://github.com/ibuhs/MarvelUltimateiOS) | Marvel: Ultimate Alliance (Gold Edition) | 30 FPS in the first minute of the story; up to 60 FPS in menus and movies | Direct Metal | Start of the story playable; every zone and comic mission loads on a Mac; online features not available; shaders built before the game starts |
 | [**SpecOpsiOS**](https://github.com/ibuhs/SpecOpsiOS) | Spec Ops: The Line | 30 FPS, the game's cap, in the prologue and first chapter (mean 30.0) | Direct Metal | Start of the campaign playable; every campaign map opened on a Mac; online features not available; shaders built before the game starts |
 | [**SpidermanSDiOS**](https://github.com/ibuhs/SpidermanSDiOS) | Spider-Man: Shattered Dimensions | 30 FPS, the game's cap, in 27 of 32 windows of the opening, mean 29.8 | Direct Metal | Opening playable; parts of the first four levels run on a Mac; online features not available; shaders built before the game starts |
+| [**SpidermanEOTiOS**](https://github.com/ibuhs/SpidermanEOTiOS) | Spider-Man: Edge of Time | 30 FPS, the game's cap; mean 29.8 in two short sessions | Direct Metal | Played from the start on an iPhone Duo; 73 of its 158 checkpoints opened and played by script on a Mac; cheats and checkpoint skip; shaders built before the game starts |
 | [**WolverineiOS**](https://github.com/ibuhs/WolverineiOS) | X-Men Origins: Wolverine – Uncaged Edition | 30 FPS, the game's cap, in 30 of 35 windows of the opening, mean 29.8 | Direct Metal | Start of the story playable; every checkpoint loads on a Mac; shaders built before the game starts |
 | [**Spiderman3iOS**](https://github.com/ibuhs/Spiderman3iOS) | Spider-Man 3 | 30 FPS, the game's cap, in 71 of 91 windows of a 15-minute session, mean 29.9 | Direct Metal | Story and open city playable; every story mission starts on a Mac; shaders built before the game starts |
 | [**GTAViOS**](https://github.com/ibuhs/GTAViOS) | Grand Theft Auto V | Mean 29.9 FPS against the game's 30 FPS cap in the first 9.5 minutes of play; mean 28.7 once the phone was hot | Direct Metal | Start of the story and the open world playable; both discs; Online not available; shaders built before the game starts |
@@ -296,6 +297,10 @@ Spec Ops: The Line, Yager's third-person shooter on Unreal Engine 3, from the me
 ### [SpidermanSDiOS](https://github.com/ibuhs/SpidermanSDiOS)
 
 Spider-Man: Shattered Dimensions, Beenox's 2010 action game across four Spider-Man universes, from the menus into the opening of a new game. In a 6-minute first session on the phone the opening averaged 29.8 FPS against the game's 30 FPS cap, with under one processor core in use and single pauses of up to 0.9 seconds. On a Mac the first four levels, one from each universe, were run from checkpoint to checkpoint with a test command; the levels after those have not been tried. The game has two executables, one for the engine and one for the game itself, and needed no corrections to the translated code beyond its C runtime's error jumps. As in Battle4iOS, the recorded shaders are built behind a progress screen at launch, which took 4.7 seconds the first time.
+
+### [SpidermanEOTiOS](https://github.com/ibuhs/SpidermanEOTiOS)
+
+Spider-Man: Edge of Time, Beenox's 2011 action game with two Spider-Men in two times. In two sessions of 2.5 and 3 minutes on the phone it averaged 29.9 and 29.8 FPS against the game's 30 FPS cap. On a Mac 73 of its 158 checkpoints, spread over the whole story, were opened and played by script. The game itself is a library next to the engine, translated into a library of its own. Some cutscenes draw to over a hundred differently shaped targets, which the renderer kept until the title ended; it now frees the unused ones. A Cheats panel has invincibility, stamina, one-hit kills, upgrades and a skip to the next checkpoint.
 
 ### [WolverineiOS](https://github.com/ibuhs/WolverineiOS)
 
