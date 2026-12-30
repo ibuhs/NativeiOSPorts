@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-iOS-black)
 ![CPU](https://img.shields.io/badge/CPU-native%20ARM64-blue)
 ![Method](https://img.shields.io/badge/method-static%20recompilation-purple)
-![Games](https://img.shields.io/badge/games-101-brightgreen)
+![Games](https://img.shields.io/badge/games-103-brightgreen)
 
 </div>
 
@@ -67,7 +67,9 @@ None of the repositories contain game code or assets. Each one needs your own di
 | [**MarvelUltimateiOS**](https://github.com/ibuhs/MarvelUltimateiOS) | Marvel: Ultimate Alliance (Gold Edition) | 30 FPS in the first minute of the story; up to 60 FPS in menus and movies | Direct Metal | Start of the story playable; every zone and comic mission loads on a Mac; online features not available; shaders built before the game starts |
 | [**SpecOpsiOS**](https://github.com/ibuhs/SpecOpsiOS) | Spec Ops: The Line | 30 FPS, the game's cap, in the prologue and first chapter (mean 30.0) | Direct Metal | Start of the campaign playable; every campaign map opened on a Mac; online features not available; shaders built before the game starts |
 | [**SpidermanSDiOS**](https://github.com/ibuhs/SpidermanSDiOS) | Spider-Man: Shattered Dimensions | 30 FPS, the game's cap, in 27 of 32 windows of the opening, mean 29.8 | Direct Metal | Opening playable; parts of the first four levels run on a Mac; online features not available; shaders built before the game starts |
+| [**SpidermanWOSiOS**](https://github.com/ibuhs/SpidermanWOSiOS) | Spider-Man: Web of Shadows | 30 FPS, the game's cap, mean 29.9 on a Mac; not played on an iPhone | Direct Metal | New game, the prelude and a loaded save; 46 missions from every act opened and played by script on a Mac; shaders built before the game starts |
 | [**SpidermanEOTiOS**](https://github.com/ibuhs/SpidermanEOTiOS) | Spider-Man: Edge of Time | 30 FPS, the game's cap; mean 29.8 in two short sessions | Direct Metal | Played from the start on an iPhone Duo; 73 of its 158 checkpoints opened and played by script on a Mac; cheats and checkpoint skip; shaders built before the game starts |
+| [**SpidermanFOFiOS**](https://github.com/ibuhs/SpidermanFOFiOS) | Spider-Man: Friend or Foe | Up to 60 FPS, mean 58.9 on a Mac; not played on an iPhone | Direct Metal | New game and a loaded save; 101 of its 103 areas opened and played by script on a Mac; shaders built before the game starts |
 | [**WolverineiOS**](https://github.com/ibuhs/WolverineiOS) | X-Men Origins: Wolverine – Uncaged Edition | 30 FPS, the game's cap, in 30 of 35 windows of the opening, mean 29.8 | Direct Metal | Start of the story playable; every checkpoint loads on a Mac; shaders built before the game starts |
 | [**Spiderman3iOS**](https://github.com/ibuhs/Spiderman3iOS) | Spider-Man 3 | 30 FPS, the game's cap, in 71 of 91 windows of a 15-minute session, mean 29.9 | Direct Metal | Story and open city playable; every story mission starts on a Mac; shaders built before the game starts |
 | [**GTAViOS**](https://github.com/ibuhs/GTAViOS) | Grand Theft Auto V | Mean 29.9 FPS against the game's 30 FPS cap in the first 9.5 minutes of play; mean 28.7 once the phone was hot | Direct Metal | Start of the story and the open world playable; both discs; Online not available; shaders built before the game starts |
@@ -301,6 +303,14 @@ Spider-Man: Shattered Dimensions, Beenox's 2010 action game across four Spider-M
 ### [SpidermanEOTiOS](https://github.com/ibuhs/SpidermanEOTiOS)
 
 Spider-Man: Edge of Time, Beenox's 2011 action game with two Spider-Men in two times. In two sessions of 2.5 and 3 minutes on the phone it averaged 29.9 and 29.8 FPS against the game's 30 FPS cap. On a Mac 73 of its 158 checkpoints, spread over the whole story, were opened and played by script. The game itself is a library next to the engine, translated into a library of its own. Some cutscenes draw to over a hundred differently shaped targets, which the renderer kept until the title ended; it now frees the unused ones. A Cheats panel has invincibility, stamina, one-hit kills, upgrades and a skip to the next checkpoint.
+
+### [SpidermanFOFiOS](https://github.com/ibuhs/SpidermanFOFiOS)
+
+Spider-Man: Friend or Foe, Next Level Games' 2007 brawler in which Spider-Man fights next to his old enemies. On a Mac 101 of its 103 areas, in all five worlds, were opened and played by script, with a mean of 58.9 FPS. It has not been played on an iPhone. A thread that waited for the GPU without a pause had held a whole core.
+
+### [SpidermanWOSiOS](https://github.com/ibuhs/SpidermanWOSiOS)
+
+Spider-Man: Web of Shadows, the 2008 open-city game with the red and the black suit. On a Mac 46 missions from every act were opened and played by script, with a mean of 29.9 FPS against the game's 30 FPS cap. It has not been played on an iPhone. It shares the engine of Spider-Man 3, and that port's fixes for its job queue and its sound carried over.
 
 ### [WolverineiOS](https://github.com/ibuhs/WolverineiOS)
 
